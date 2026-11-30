@@ -28,6 +28,32 @@
     --font:'Rubik','Noto Sans Ethiopic','Noto Sans Devanagari','Noto Sans Thai',system-ui,-apple-system,'Segoe UI',sans-serif;
   }
   *{margin:0;padding:0;box-sizing:border-box}
+  /* Contact form dialog */
+  .cf{border:0;padding:0;margin:auto;width:min(560px,calc(100% - 32px));max-height:calc(100% - 32px);border-radius:24px;background:var(--surface);color:var(--text-primary);box-shadow:var(--shadow)}
+  .cf::backdrop{background:rgba(17,24,33,.55)}
+  .cf-in{padding:28px;position:relative}
+  .cf-x{position:absolute;top:16px;inset-inline-end:16px;width:44px;height:44px;border-radius:14px;border:0;background:var(--canvas);color:var(--ink);display:grid;place-items:center;cursor:pointer}
+  .cf-x:hover{background:var(--mist)}
+  .cf .tile{margin-bottom:14px}
+  .cf h2{font-size:24px;line-height:31px;font-weight:700;padding-inline-end:52px}
+  .cf .cf-sub{margin:6px 0 20px;font-size:15px;line-height:23px;color:var(--text-secondary)}
+  .cf form{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .cf label{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:500;color:var(--text-body)}
+  .cf label.full{grid-column:1/-1}
+  .cf label small{font-weight:400;color:var(--text-secondary)}
+  .cf input,.cf textarea{font:inherit;font-size:16px;color:var(--text-primary);background:var(--canvas);border:1.5px solid var(--border);border-radius:14px;padding:12px 14px;min-height:48px;width:100%}
+  .cf textarea{min-height:130px;resize:vertical;line-height:1.5}
+  .cf input:focus,.cf textarea:focus{outline:none;border-color:var(--accent);background:var(--surface)}
+  .cf .hp{position:absolute;top:0;inset-inline-start:0;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);opacity:0;pointer-events:none}
+  .cf .cf-err{grid-column:1/-1;font-size:14px;line-height:21px;color:var(--ink);background:var(--sand-tint);border-radius:14px;padding:10px 14px}
+  .cf .cf-err a{color:var(--accent);font-weight:700}
+  .cf .cf-send{grid-column:1/-1;border:0;cursor:pointer;font-family:inherit}
+  .cf .cf-send[disabled]{opacity:.6;cursor:wait}
+  .cf-done{text-align:center;padding:12px 0 4px}
+  .cf-done svg.i{width:48px;height:48px;color:var(--success);margin-bottom:12px}
+  .cf-done h2{padding:0}
+  .cf-done .btn{margin-top:20px;border:0;cursor:pointer;font-family:inherit}
+  @media (max-width:560px){.cf-in{padding:22px 18px}.cf form{grid-template-columns:1fr}.cf h2{font-size:21px;line-height:28px}}
   body{font-family:var(--font);font-size:16px;line-height:1.5;background:var(--canvas);color:var(--text-primary);overflow-x:hidden;-webkit-font-smoothing:antialiased}
   svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
   .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
@@ -208,7 +234,7 @@
   .lang-mode{flex-shrink:0;color:var(--accent)}
   .lang-mode svg.i{width:16px;height:16px}
   .lang-mode.txt{font-size:10px;font-weight:700;color:var(--sand-ink);background:var(--sand-tint);border-radius:999px;padding:2px 7px}
-  .legend{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;margin-top:24px;font-size:14px;color:var(--text-secondary)}
+  .legend{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;margin:-16px 0 28px;font-size:14px;color:var(--text-secondary)}
   .legend span{display:inline-flex;align-items:center;gap:6px}
   .legend svg.i{width:16px;height:16px;color:var(--accent)}
   .legend .t{font-size:10px;font-weight:700;color:var(--sand-ink);background:var(--sand-tint);border-radius:999px;padding:2px 7px}
@@ -279,6 +305,7 @@
     button.pk:not([aria-pressed="true"]) p,button.pk:not([aria-pressed="true"]) .mode{display:none}
     button.pk:not([aria-pressed="true"]){grid-template-areas:"tile title num"}
     button.pk p{font-size:14px;line-height:21px}
+    .pk-track.scrolly .pk-layout{position:sticky;top:84px}
   }
   /* Mobile touch and reading sizes (2026-11-30 check at 375px: targets >= 44px, text >= 12px) */
   @media (max-width:560px){
@@ -369,6 +396,9 @@
   <symbol id="i-play" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></symbol>
   <symbol id="i-monitor" viewBox="0 0 24 24"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></symbol>
   <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+  <symbol id="i-send" viewBox="0 0 24 24"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"/><path d="m21.854 2.147-10.94 10.939"/></symbol>
+  <symbol id="i-circle-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></symbol>
   <symbol id="logo-art" viewBox="0 0 52 52"><g fill="none" stroke-linecap="round"><path d="M8 12a6 6 0 0 1 6-6h16a6 6 0 0 1 6 6v10a6 6 0 0 1-6 6H16l-6 5v-6.2A6 6 0 0 1 8 22z" fill="#2F5D8A"/><path d="M14 13h14M14 18h10" stroke="#E4E9F0" stroke-width="2.4"/><path d="M44 26a6 6 0 0 0-6-6H24a6 6 0 0 0-6 6v8a6 6 0 0 0 6 6h12l6 5v-5.6A6 6 0 0 0 44 34z" fill="#1F2A37" stroke="#E4E9F0" stroke-width="2.2" stroke-linejoin="round"/><path d="M24 28h12M24 33h8" stroke="#D9C6A5" stroke-width="2.4"/></g></symbol>
 </svg>
 
@@ -448,6 +478,7 @@
       <p data-t="pk-sub"></p>
     </div>
     <p class="pk-hint" data-t="pk-hint"></p>
+    <div class="pk-track" id="pk-track">
     <div class="pk-layout">
       <div class="pk-list">
         <button type="button" class="pk" data-vid="msg" aria-pressed="true"><div class="pk-top"><div class="tile t-ink"><svg class="i"><use href="#i-message"/></svg></div><span class="num">01</span></div><h3 data-t="k1"></h3><p data-t="k1p"></p><span class="mode"><svg class="i"><use href="#i-type"/></svg><span data-t="mtext"></span></span></button>
@@ -464,6 +495,7 @@
         </div>
         <p class="vid-cap" id="vid-cap"></p>
       </div>
+    </div>
     </div>
     <p class="pk-note" data-h="note"></p>
   </div>
@@ -602,12 +634,12 @@
       <h2 data-t="l-title"></h2>
       <p data-t="l-sub"></p>
     </div>
-    <div class="lang-grid" id="lang-grid"></div>
     <div class="legend">
       <span><svg class="i"><use href="#i-mic"/></svg><span data-t="l-voice"></span></span>
       <span><span class="t" data-t="textonly"></span><span data-t="l-text"></span></span>
       <span><svg class="i"><use href="#i-monitor"/></svg><span data-t="l-ui"></span></span>
     </div>
+    <div class="lang-grid" id="lang-grid"></div>
   </div>
 </section>
 
@@ -621,6 +653,33 @@
     </div>
   </div>
 </section>
+
+<dialog class="cf" id="cf" aria-labelledby="cf-title">
+  <div class="cf-in">
+    <button type="button" class="cf-x" id="cf-x"><svg class="i"><use href="#i-x"/></svg></button>
+    <div id="cf-form-wrap">
+      <div class="tile t-ink"><svg class="i"><use href="#i-mail"/></svg></div>
+      <h2 id="cf-title"></h2>
+      <p class="cf-sub" id="cf-sub"></p>
+      <form id="cf-form" novalidate>
+        <label><span data-t="cf-name"></span><input name="name" required maxlength="100" autocomplete="name"></label>
+        <label><span data-t="cf-email"></span><input name="email" type="email" required maxlength="200" autocomplete="email" dir="ltr"></label>
+        <label><span><span data-t="cf-phone"></span> <small data-t="cf-opt"></small></span><input name="phone" type="tel" maxlength="40" autocomplete="tel" dir="ltr"></label>
+        <label><span><span data-t="cf-company"></span> <small data-t="cf-opt"></small></span><input name="company" maxlength="120" autocomplete="organization"></label>
+        <label class="full"><span data-t="cf-msg"></span><textarea name="message" required maxlength="4000" dir="auto"></textarea></label>
+        <div class="hp" aria-hidden="true"><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div>
+        <p class="cf-err" id="cf-err" role="alert" hidden></p>
+        <button type="submit" class="btn btn-primary cf-send" id="cf-send"><svg class="i"><use href="#i-send"/></svg><span data-t="cf-send"></span></button>
+      </form>
+    </div>
+    <div class="cf-done" id="cf-done" hidden>
+      <svg class="i"><use href="#i-circle-check"/></svg>
+      <h2 data-t="cf-ok"></h2>
+      <p class="cf-sub" id="cf-ok-p"></p>
+      <button type="button" class="btn btn-primary" id="cf-ok-close"><span data-t="pk-close"></span></button>
+    </div>
+  </div>
+</dialog>
 
 <footer>
   <div class="wrap">
@@ -757,10 +816,32 @@ const T = {
 "v-cap-meet": "A meeting in the room: a live transcript in your language, and a summary sent to each participant in theirs.",
 "v-cap-call": "A Zoom call where each side speaks their own language and hears the other in theirs.",
 "v-cap-link": "Send a link, the other side opens it on their phone, and you talk.",
-"pk-hint": "Tap a part to see it in action",
+"pk-hint": "Scroll down or tap a part to see it in action",
 "hubpair": "עברית",
 "pk-watch": "Watch the demo",
 "pk-close": "Close",
+"cf-general": "Contact us",
+"cf-general-sub": "Tell us what you need and we’ll get back to you.",
+"cf-workers": "Talk to us about your team",
+"cf-workers-sub": "Which languages does your team speak, and how many people are in it?",
+"cf-meetings": "Talk to us about your meetings",
+"cf-meetings-sub": "What kind of meetings do you hold, and in which languages?",
+"cf-absorption": "Talk to us about absorption",
+"cf-absorption-sub": "Who are you helping settle in, and which languages do they speak?",
+"cf-management": "Talk to us about your communication",
+"cf-management-sub": "How does your organization communicate today, and what would you like to improve?",
+"cf-name": "Full name",
+"cf-email": "Email",
+"cf-phone": "Phone",
+"cf-company": "Company or organization",
+"cf-opt": "(optional)",
+"cf-msg": "Message",
+"cf-send": "Send",
+"cf-sending": "Sending…",
+"cf-missing": "Please fill in your name, a valid email and a message.",
+"cf-fail": "We couldn’t send your message. Please try again, or email us at ",
+"cf-ok": "Thanks, your message was sent",
+"cf-ok-p": "We’ll get back to you soon at ",
 "page-title": "LS Duet · One language package for all your communication"
 },
 "he": {
@@ -885,10 +966,32 @@ const T = {
 "v-cap-meet": "פגישה בחדר: תמלול חי בשפה שלכם, וסיכום שנשלח לכל משתתף בשפה שלו.",
 "v-cap-call": "שיחת Zoom שבה כל צד מדבר בשפה שלו ושומע את השני בשפה שלו.",
 "v-cap-link": "שולחים קישור, הצד השני פותח אותו בטלפון, ומדברים.",
-"pk-hint": "לחצו על חלק כדי לראות אותו בפעולה",
+"pk-hint": "גללו למטה או לחצו על חלק כדי לראות אותו בפעולה",
 "hubpair": "English",
 "pk-watch": "צפו בהדגמה",
 "pk-close": "סגירה",
+"cf-general": "צרו קשר",
+"cf-general-sub": "ספרו לנו מה אתם צריכים ונחזור אליכם.",
+"cf-workers": "דברו איתנו על הצוות שלכם",
+"cf-workers-sub": "באילו שפות הצוות שלכם מדבר, וכמה אנשים יש בו?",
+"cf-meetings": "דברו איתנו על הפגישות שלכם",
+"cf-meetings-sub": "איזה סוג פגישות אתם מקיימים, ובאילו שפות?",
+"cf-absorption": "דברו איתנו על קליטה",
+"cf-absorption-sub": "את מי אתם מלווים בקליטה, ובאילו שפות הם מדברים?",
+"cf-management": "דברו איתנו על ניהול התקשורת",
+"cf-management-sub": "איך הארגון שלכם מתקשר היום, ומה הייתם רוצים לשפר?",
+"cf-name": "שם מלא",
+"cf-email": "אימייל",
+"cf-phone": "טלפון",
+"cf-company": "חברה או ארגון",
+"cf-opt": "(לא חובה)",
+"cf-msg": "הודעה",
+"cf-send": "שליחה",
+"cf-sending": "שולחים…",
+"cf-missing": "נא למלא שם, כתובת אימייל תקינה והודעה.",
+"cf-fail": "לא הצלחנו לשלוח את ההודעה. נסו שוב, או כתבו לנו ישירות ל-",
+"cf-ok": "תודה, ההודעה נשלחה",
+"cf-ok-p": "נחזור אליכם בהקדם לכתובת ",
 "page-title": "LS Duet · חבילת שפה אחת לכל התקשורת שלכם"
 }
 };
@@ -898,10 +1001,10 @@ const LANGS = [["he", "עברית", "Hebrew", "עברית"], ["en", "English", "
 // No speech (Soniox has no STT/TTS for them, checked 2026-11-30): text only.
 const TEXT_ONLY = ["am", "ka", "ne", "si", "zu", "st", "nso"];
 const PAGE_LANGS = ['en', 'he'];
-const WA = '972526044425';
-const WA_MSG = {
-  en: { main: "I'd like details about the LS Duet language package", workers: "I'd like details about LS Duet for foreign workers", meetings: "I'd like details about LS Duet for meetings", absorption: "I'd like details about LS Duet for absorption and integration", management: "I'd like details about LS Duet for communication management" },
-  he: { main: 'אשמח לפרטים על חבילת השפה של LS Duet', workers: 'אשמח לפרטים על LS Duet לעובדים זרים', meetings: 'אשמח לפרטים על LS Duet לפגישות', absorption: 'אשמח לפרטים על LS Duet לקליטה והשתלבות', management: 'אשמח לפרטים על LS Duet לניהול תקשורת' },
+// First line of the message box when the form is opened from a section's button.
+const CF_START = {
+  en: { general: '', workers: "I'd like details about LS Duet for foreign workers", meetings: "I'd like details about LS Duet for meetings", absorption: "I'd like details about LS Duet for absorption and integration", management: "I'd like details about LS Duet for communication management" },
+  he: { general: '', workers: 'אשמח לפרטים על LS Duet לעובדים זרים', meetings: 'אשמח לפרטים על LS Duet לפגישות', absorption: 'אשמח לפרטים על LS Duet לקליטה והשתלבות', management: 'אשמח לפרטים על LS Duet לניהול תקשורת' },
 };
 const VIDS = { msg: 'wa-', f2f: 'f2f-', meet: 'meet-', call: 'call-', link: 'link-' };
 const mobileStage = matchMedia('(max-width: 820px)');
@@ -956,6 +1059,7 @@ document.querySelectorAll('.pk[data-vid]').forEach((b) => (b.onclick = () => {
   if (!mobileStage.matches) {
     curVid = b.dataset.vid;
     setVideo(true);
+    if (scrollyOn()) { goToPart([...pkBtns].indexOf(b)); return; }
     const L = stageHome.getBoundingClientRect();
     if (L.top < 80 || L.bottom > innerHeight - 10) scrollTo({ top: scrollY + L.top - 90, behavior: 'smooth' });
     return;
@@ -968,13 +1072,106 @@ document.querySelectorAll('.pk[data-vid]').forEach((b) => (b.onclick = () => {
   setVideo(true);
   scrollTo({ top: b.getBoundingClientRect().top + scrollY - 76, behavior: 'smooth' });
 }));
-mobileStage.addEventListener('change', () => { closeInline(); if (!mobileStage.matches) setVideo(false); });
+mobileStage.addEventListener('change', () => { closeInline(); if (!mobileStage.matches) setVideo(false); layoutScrolly(); });
 
-function waLink(kind) { return 'https://wa.me/' + WA + '?text=' + encodeURIComponent(WA_MSG[curLang][kind]); }
+// Desktop: the package section stays pinned while you scroll, and each stretch of
+// scrolling moves to the next part (and its video). Off on phones and short windows.
+const pkBtns = document.querySelectorAll('.pk[data-vid]');
+const pkTrack = document.getElementById('pk-track');
+const PK_TOP = 84;
+let pkStep = 0, pkLock = 0;
+function scrollyOn() { return pkTrack.classList.contains('scrolly'); }
+function layoutScrolly() {
+  const on = !mobileStage.matches && innerHeight >= 600;
+  pkTrack.classList.toggle('scrolly', on);
+  if (!on) { pkTrack.style.height = ''; return; }
+  pkStep = Math.round(Math.min(480, Math.max(280, innerHeight * 0.5)));
+  const h = pkTrack.firstElementChild.offsetHeight;
+  pkTrack.style.height = (h + pkBtns.length * pkStep) + 'px';
+  syncScrolly();
+}
+function syncScrolly() {
+  if (!scrollyOn() || Date.now() < pkLock) return;
+  const p = PK_TOP - pkTrack.getBoundingClientRect().top;
+  const i = Math.min(pkBtns.length - 1, Math.max(0, Math.floor(p / pkStep)));
+  const vid = pkBtns[i].dataset.vid;
+  if (vid !== curVid) { curVid = vid; setVideo(true); }
+}
+function goToPart(i) {
+  const top = pkTrack.getBoundingClientRect().top + scrollY - PK_TOP + i * pkStep + Math.round(pkStep / 2);
+  pkLock = Date.now() + 1200;
+  scrollTo({ top, behavior: 'smooth' });
+}
+addEventListener('scroll', syncScrolly, { passive: true });
+addEventListener('scrollend', () => { pkLock = 0; syncScrolly(); });
+addEventListener('resize', layoutScrolly);
+if (window.ResizeObserver) new ResizeObserver(() => { if (scrollyOn()) pkTrack.style.height = (pkTrack.firstElementChild.offsetHeight + pkBtns.length * pkStep) + 'px'; }).observe(pkTrack.firstElementChild);
+
+// Contact form: every "Contact us" / "Talk to us about ..." button opens it,
+// titled for the section it came from. The LS Duet backend emails it to info@.
+const CF_URL = 'https://europe-west3-ls-duet.cloudfunctions.net/submitContactForm';
+const CF_MAIL = 'info@lifesync-connect.com';
+const cf = document.getElementById('cf');
+const cfForm = document.getElementById('cf-form');
+let cfTopic = 'general';
+function cfTexts() {
+  const t = T[curLang];
+  document.getElementById('cf-title').textContent = t['cf-' + cfTopic];
+  document.getElementById('cf-sub').textContent = t['cf-' + cfTopic + '-sub'];
+  document.getElementById('cf-x').setAttribute('aria-label', t['pk-close']);
+}
+function openContact(topic) {
+  cfTopic = topic;
+  cfTexts();
+  document.getElementById('cf-form-wrap').hidden = false;
+  document.getElementById('cf-done').hidden = true;
+  document.getElementById('cf-err').hidden = true;
+  // Prefill the section's opening line, unless the visitor already wrote their own.
+  const msg = cfForm.elements.message;
+  const starts = Object.values(CF_START).flatMap((m) => Object.values(m));
+  if (!msg.value.trim() || starts.includes(msg.value.trim())) msg.value = CF_START[curLang][topic] || '';
+  cf.showModal();
+  cfForm.elements.name.focus();
+}
+function cfError(key) {
+  const e = document.getElementById('cf-err');
+  e.replaceChildren(T[curLang][key]);
+  if (key === 'cf-fail') { const a = document.createElement('a'); a.href = 'mailto:' + CF_MAIL; a.dir = 'ltr'; a.textContent = CF_MAIL; e.append(a); }
+  e.hidden = false;
+}
+cfForm.onsubmit = async (ev) => {
+  ev.preventDefault();
+  const f = cfForm.elements;
+  if (!f.name.value.trim() || !f.message.value.trim() || !f.email.value.trim() || !f.email.checkValidity()) { cfError('cf-missing'); return; }
+  document.getElementById('cf-err').hidden = true;
+  const btn = document.getElementById('cf-send');
+  btn.disabled = true; btn.querySelector('span').textContent = T[curLang]['cf-sending'];
+  const body = { topic: cfTopic, lang: curLang };
+  ['name', 'email', 'phone', 'company', 'message', 'website'].forEach((k) => (body[k] = f[k].value));
+  let ok = false;
+  try {
+    const r = await fetch(CF_URL, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+    ok = r.ok;
+  } catch (e) { ok = false; }
+  btn.disabled = false; btn.querySelector('span').textContent = T[curLang]['cf-send'];
+  if (!ok) { cfError('cf-fail'); return; }
+  const p = document.getElementById('cf-ok-p');
+  p.replaceChildren(T[curLang]['cf-ok-p']);
+  const b = document.createElement('b'); b.dir = 'ltr'; b.textContent = f.email.value.trim(); p.append(b, '.');
+  cfForm.reset();
+  document.getElementById('cf-form-wrap').hidden = true;
+  document.getElementById('cf-done').hidden = false;
+};
+document.getElementById('cf-x').onclick = () => cf.close();
+document.getElementById('cf-ok-close').onclick = () => cf.close();
+cf.addEventListener('click', (e) => { if (e.target === cf) cf.close(); });
 function setLinks() {
   const by = (key) => document.querySelectorAll('[data-t="' + key + '"]');
-  by('cta2').forEach((s) => { const a = s.closest('a'); if (a) { a.href = waLink('main'); a.target = '_blank'; a.rel = 'noopener'; } });
-  [['w-cta', 'workers'], ['m-cta', 'meetings'], ['i-cta', 'absorption'], ['c-cta', 'management']].forEach(([key, kind]) => by(key).forEach((s) => { const a = s.closest('a'); if (a) { a.href = waLink(kind); a.target = '_blank'; a.rel = 'noopener'; } }));
+  [['cta2', 'general'], ['w-cta', 'workers'], ['m-cta', 'meetings'], ['i-cta', 'absorption'], ['c-cta', 'management']].forEach(([key, topic]) => by(key).forEach((s) => {
+    const a = s.closest('a'); if (!a) return;
+    a.href = '#contact'; a.removeAttribute('target'); a.removeAttribute('rel');
+    a.onclick = (e) => { e.preventDefault(); openContact(topic); };
+  }));
 }
 
 function apply(l) {
@@ -988,6 +1185,7 @@ function apply(l) {
   document.querySelectorAll('#lang-list a').forEach((a) => a.setAttribute('aria-current', String(a.dataset.lang === l)));
   document.getElementById('home-link').href = l === 'en' ? './' : './?lang=' + l;
   setLinks();
+  if (cf.open) cfTexts();
   renderLangs(l);
   if (mobileStage.matches) closeInline(); else setVideo(false, true);
 }
@@ -1008,6 +1206,7 @@ langList.querySelectorAll('a').forEach((a) => (a.onclick = (e) => {
 // English by default; ?lang=he opens Hebrew (old links with ?lang=fr|de|ru fall back to English for now)
 const q = new URLSearchParams(location.search).get('lang');
 apply(PAGE_LANGS.includes(q) ? q : 'en');
+layoutScrolly();
 </script>
 </body>
 </html>
