@@ -208,7 +208,7 @@
   .lang-mode{flex-shrink:0;color:var(--accent)}
   .lang-mode svg.i{width:16px;height:16px}
   .lang-mode.txt{font-size:10px;font-weight:700;color:var(--sand-ink);background:var(--sand-tint);border-radius:999px;padding:2px 7px}
-  .legend{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;margin-top:24px;font-size:14px;color:var(--text-secondary)}
+  .legend{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;margin:-16px 0 28px;font-size:14px;color:var(--text-secondary)}
   .legend span{display:inline-flex;align-items:center;gap:6px}
   .legend svg.i{width:16px;height:16px;color:var(--accent)}
   .legend .t{font-size:10px;font-weight:700;color:var(--sand-ink);background:var(--sand-tint);border-radius:999px;padding:2px 7px}
@@ -279,6 +279,7 @@
     button.pk:not([aria-pressed="true"]) p,button.pk:not([aria-pressed="true"]) .mode{display:none}
     button.pk:not([aria-pressed="true"]){grid-template-areas:"tile title num"}
     button.pk p{font-size:14px;line-height:21px}
+    .pk-track.scrolly .pk-layout{position:sticky;top:84px}
   }
   /* Mobile touch and reading sizes (2026-11-30 check at 375px: targets >= 44px, text >= 12px) */
   @media (max-width:560px){
@@ -448,6 +449,7 @@
       <p data-t="pk-sub"></p>
     </div>
     <p class="pk-hint" data-t="pk-hint"></p>
+    <div class="pk-track" id="pk-track">
     <div class="pk-layout">
       <div class="pk-list">
         <button type="button" class="pk" data-vid="msg" aria-pressed="true"><div class="pk-top"><div class="tile t-ink"><svg class="i"><use href="#i-message"/></svg></div><span class="num">01</span></div><h3 data-t="k1"></h3><p data-t="k1p"></p><span class="mode"><svg class="i"><use href="#i-type"/></svg><span data-t="mtext"></span></span></button>
@@ -464,6 +466,7 @@
         </div>
         <p class="vid-cap" id="vid-cap"></p>
       </div>
+    </div>
     </div>
     <p class="pk-note" data-h="note"></p>
   </div>
@@ -602,12 +605,12 @@
       <h2 data-t="l-title"></h2>
       <p data-t="l-sub"></p>
     </div>
-    <div class="lang-grid" id="lang-grid"></div>
     <div class="legend">
       <span><svg class="i"><use href="#i-mic"/></svg><span data-t="l-voice"></span></span>
       <span><span class="t" data-t="textonly"></span><span data-t="l-text"></span></span>
       <span><svg class="i"><use href="#i-monitor"/></svg><span data-t="l-ui"></span></span>
     </div>
+    <div class="lang-grid" id="lang-grid"></div>
   </div>
 </section>
 
@@ -757,7 +760,7 @@ const T = {
 "v-cap-meet": "A meeting in the room: a live transcript in your language, and a summary sent to each participant in theirs.",
 "v-cap-call": "A Zoom call where each side speaks their own language and hears the other in theirs.",
 "v-cap-link": "Send a link, the other side opens it on their phone, and you talk.",
-"pk-hint": "Tap a part to see it in action",
+"pk-hint": "Scroll down or tap a part to see it in action",
 "hubpair": "עברית",
 "pk-watch": "Watch the demo",
 "pk-close": "Close",
@@ -885,7 +888,7 @@ const T = {
 "v-cap-meet": "פגישה בחדר: תמלול חי בשפה שלכם, וסיכום שנשלח לכל משתתף בשפה שלו.",
 "v-cap-call": "שיחת Zoom שבה כל צד מדבר בשפה שלו ושומע את השני בשפה שלו.",
 "v-cap-link": "שולחים קישור, הצד השני פותח אותו בטלפון, ומדברים.",
-"pk-hint": "לחצו על חלק כדי לראות אותו בפעולה",
+"pk-hint": "גללו למטה או לחצו על חלק כדי לראות אותו בפעולה",
 "hubpair": "English",
 "pk-watch": "צפו בהדגמה",
 "pk-close": "סגירה",
@@ -956,6 +959,7 @@ document.querySelectorAll('.pk[data-vid]').forEach((b) => (b.onclick = () => {
   if (!mobileStage.matches) {
     curVid = b.dataset.vid;
     setVideo(true);
+    if (scrollyOn()) { goToPart([...pkBtns].indexOf(b)); return; }
     const L = stageHome.getBoundingClientRect();
     if (L.top < 80 || L.bottom > innerHeight - 10) scrollTo({ top: scrollY + L.top - 90, behavior: 'smooth' });
     return;
@@ -968,7 +972,40 @@ document.querySelectorAll('.pk[data-vid]').forEach((b) => (b.onclick = () => {
   setVideo(true);
   scrollTo({ top: b.getBoundingClientRect().top + scrollY - 76, behavior: 'smooth' });
 }));
-mobileStage.addEventListener('change', () => { closeInline(); if (!mobileStage.matches) setVideo(false); });
+mobileStage.addEventListener('change', () => { closeInline(); if (!mobileStage.matches) setVideo(false); layoutScrolly(); });
+
+// Desktop: the package section stays pinned while you scroll, and each stretch of
+// scrolling moves to the next part (and its video). Off on phones and short windows.
+const pkBtns = document.querySelectorAll('.pk[data-vid]');
+const pkTrack = document.getElementById('pk-track');
+const PK_TOP = 84;
+let pkStep = 0, pkLock = 0;
+function scrollyOn() { return pkTrack.classList.contains('scrolly'); }
+function layoutScrolly() {
+  const on = !mobileStage.matches && innerHeight >= 600;
+  pkTrack.classList.toggle('scrolly', on);
+  if (!on) { pkTrack.style.height = ''; return; }
+  pkStep = Math.round(Math.min(480, Math.max(280, innerHeight * 0.5)));
+  const h = pkTrack.firstElementChild.offsetHeight;
+  pkTrack.style.height = (h + pkBtns.length * pkStep) + 'px';
+  syncScrolly();
+}
+function syncScrolly() {
+  if (!scrollyOn() || Date.now() < pkLock) return;
+  const p = PK_TOP - pkTrack.getBoundingClientRect().top;
+  const i = Math.min(pkBtns.length - 1, Math.max(0, Math.floor(p / pkStep)));
+  const vid = pkBtns[i].dataset.vid;
+  if (vid !== curVid) { curVid = vid; setVideo(true); }
+}
+function goToPart(i) {
+  const top = pkTrack.getBoundingClientRect().top + scrollY - PK_TOP + i * pkStep + Math.round(pkStep / 2);
+  pkLock = Date.now() + 1200;
+  scrollTo({ top, behavior: 'smooth' });
+}
+addEventListener('scroll', syncScrolly, { passive: true });
+addEventListener('scrollend', () => { pkLock = 0; syncScrolly(); });
+addEventListener('resize', layoutScrolly);
+if (window.ResizeObserver) new ResizeObserver(() => { if (scrollyOn()) pkTrack.style.height = (pkTrack.firstElementChild.offsetHeight + pkBtns.length * pkStep) + 'px'; }).observe(pkTrack.firstElementChild);
 
 function waLink(kind) { return 'https://wa.me/' + WA + '?text=' + encodeURIComponent(WA_MSG[curLang][kind]); }
 function setLinks() {
@@ -1008,6 +1045,7 @@ langList.querySelectorAll('a').forEach((a) => (a.onclick = (e) => {
 // English by default; ?lang=he opens Hebrew (old links with ?lang=fr|de|ru fall back to English for now)
 const q = new URLSearchParams(location.search).get('lang');
 apply(PAGE_LANGS.includes(q) ? q : 'en');
+layoutScrolly();
 </script>
 </body>
 </html>
