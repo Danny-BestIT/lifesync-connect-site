@@ -90,6 +90,11 @@
   .mini .tile{width:32px;height:32px;border-radius:11px}
   .mini .tile svg.i{width:16px;height:16px}
   .mini small{font-weight:500;color:var(--text-secondary);margin-inline-start:auto;padding-inline-start:10px}
+  a.mini{text-decoration:none;cursor:pointer;min-height:48px;transition:background .15s,box-shadow .15s}
+  a.mini:hover{background:#fff;box-shadow:0 10px 26px rgba(31,42,55,.22)}
+  .mini .go{width:16px;height:16px;color:var(--text-secondary);transform:rotate(-90deg);margin-inline-start:2px}
+  [dir="rtl"] .mini .go{transform:rotate(90deg)}
+  .plan:target{border-color:var(--accent);box-shadow:0 0 0 3px rgba(47,93,138,.18)}
 
   .tile{width:48px;height:48px;border-radius:16px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
   .tile svg.i{width:24px;height:24px}
@@ -327,10 +332,10 @@
     </div>
     <div class="visual">
       <img class="photo" src="img/hero.webp" data-alt="alt-hero" alt="" />
-      <div class="stack-cards" aria-hidden="true">
-        <div class="mini"><span class="tile t-ink"><svg class="i"><use href="#i-message"/></svg></span>Chat<small data-p="chat"></small></div>
-        <div class="mini"><span class="tile t-accent"><svg class="i"><use href="#i-mic"/></svg></span>Talk<small data-p="talkAlone"></small></div>
-        <div class="mini"><span class="tile t-sand"><svg class="i"><use href="#i-video"/></svg></span>Meet<small data-p="meet"></small></div>
+      <div class="stack-cards">
+        <a class="mini" href="#plan-chat"><span class="tile t-ink"><svg class="i"><use href="#i-message"/></svg></span>Chat<small data-p="chat"></small><svg class="i go"><use href="#i-chevron"/></svg></a>
+        <a class="mini" href="#plan-talk"><span class="tile t-accent"><svg class="i"><use href="#i-mic"/></svg></span>Talk<small data-p="talkAlone"></small><svg class="i go"><use href="#i-chevron"/></svg></a>
+        <a class="mini" href="#plan-meet"><span class="tile t-sand"><svg class="i"><use href="#i-video"/></svg></span>Meet<small data-p="meet"></small><svg class="i go"><use href="#i-chevron"/></svg></a>
       </div>
     </div>
   </div>
@@ -345,7 +350,7 @@
     </div>
 
     <div class="plans">
-      <article class="plan">
+      <article class="plan" id="plan-chat">
         <div class="p-media">
           <img class="ph" src="img/management.webp" data-alt="alt-chat" alt="" />
           <img class="shot" src="img/wa-he.jpg" data-alt="alt-chat-shot" alt="" />
@@ -361,7 +366,7 @@
         </div>
       </article>
 
-      <article class="plan feat">
+      <article class="plan feat" id="plan-talk">
         <div class="p-media">
           <img class="ph" src="img/absorption.webp" data-alt="alt-talk" alt="" />
           <img class="shot" src="img/f2f-he.jpg" data-alt="alt-talk-shot" alt="" />
@@ -377,7 +382,7 @@
         </div>
       </article>
 
-      <article class="plan">
+      <article class="plan" id="plan-meet">
         <div class="p-media">
           <img class="ph" src="img/meet-desk.jpg" data-alt="alt-meet" alt="" />
           <span class="tag" data-t="meet-tag"></span>
