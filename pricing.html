@@ -1,16 +1,16 @@
 <!DOCTYPE html>
-<html lang="he" dir="rtl">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>LS Duet · מחירון</title>
-<meta name="description" content="מחירון LS Duet לעסקים: Chat לוואטסאפ מתורגם, Talk לשיחות ופגישות פנים אל פנים, Meet לשיחות וידאו מתורגמות. מחיר לעובד לחודש, ומחשבון לצוות." />
+<title>LS Duet · Pricing</title>
+<meta name="description" content="LS Duet pricing for businesses: Chat for translated WhatsApp, Talk for face-to-face conversations and meetings, Meet for translated video calls. Price per employee per month, with a team calculator." />
 <meta name="theme-color" content="#F5F6F8" />
 <link rel="canonical" href="https://lifesync-connect.com/pricing.html" />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://lifesync-connect.com/pricing.html" />
-<meta property="og:title" content="LS Duet · מחירון" />
-<meta property="og:description" content="משלמים רק על מה שכל עובד צריך: Chat, Talk ו-Meet, מחיר לעובד לחודש." />
+<meta property="og:title" content="LS Duet · Pricing" />
+<meta property="og:description" content="Pay only for what each employee needs: Chat, Talk and Meet, priced per employee per month." />
 <meta property="og:image" content="https://lifesync-connect.com/img/og.jpg" />
 <meta name="twitter:card" content="summary_large_image" />
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='33' fill='%231F2A37'/%3E%3Cg transform='translate(19 19) scale(1.192)' fill='none' stroke-linecap='round'%3E%3Cpath d='M8 12a6 6 0 0 1 6-6h16a6 6 0 0 1 6 6v10a6 6 0 0 1-6 6H16l-6 5v-6.2A6 6 0 0 1 8 22z' fill='%232F5D8A'/%3E%3Cpath d='M14 13h14M14 18h10' stroke='%23E4E9F0' stroke-width='2.4'/%3E%3Cpath d='M44 26a6 6 0 0 0-6-6H24a6 6 0 0 0-6 6v8a6 6 0 0 0 6 6h12l6 5v-5.6A6 6 0 0 0 44 34z' fill='%231F2A37' stroke='%23E4E9F0' stroke-width='2.2' stroke-linejoin='round'/%3E%3Cpath d='M24 28h12M24 33h8' stroke='%23D9C6A5' stroke-width='2.4'/%3E%3C/g%3E%3C/svg%3E">
@@ -46,7 +46,21 @@
   .brand{display:flex;align-items:center;gap:10px;font-size:18px;font-weight:700;color:inherit;text-decoration:none}
   .logo{background:var(--ink);display:flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:13px}
   .logo svg{width:62%;height:62%}
+  .bar-start{display:flex;align-items:center;gap:6px}
   .bar-end{display:flex;align-items:center;gap:10px}
+  .back-link{display:inline-flex;align-items:center;gap:6px;height:44px;padding:0 12px;border-radius:14px;font-size:15px;font-weight:500;color:var(--text-secondary);text-decoration:none}
+  .back-link:hover{background:var(--mist);color:var(--ink)}
+  .back-link svg.i{width:18px;height:18px}
+  [dir="rtl"] .back-link svg.i{transform:scaleX(-1)}
+  .lang-menu{position:relative}
+  .lang-btn{display:inline-flex;align-items:center;gap:8px;height:44px;padding:0 12px;border-radius:14px;background:var(--mist);font-size:14px;font-weight:700;color:var(--ink);border:0;cursor:pointer;font-family:inherit}
+  .lang-btn svg.i{width:17px;height:17px}
+  .lang-list{position:absolute;top:48px;inset-inline-end:0;min-width:170px;background:var(--surface);border-radius:16px;box-shadow:var(--shadow);padding:6px;z-index:60;display:flex;flex-direction:column}
+  .lang-list[hidden]{display:none}
+  .lang-list a{display:flex;align-items:center;min-height:44px;padding:0 14px;border-radius:12px;text-decoration:none;color:var(--ink);font-size:16px;font-weight:500}
+  .lang-list a[aria-current="true"]{background:var(--mist);font-weight:700}
+  .lang-list a:hover{background:var(--canvas)}
+  @media (max-width:600px){.back-link span{display:none}.back-link{padding:0 10px}.brand span{display:none}.bar-end{gap:6px}.lang-btn span{display:none}}
   .cur{display:inline-flex;background:var(--mist);border-radius:14px;padding:4px}
   .cur button{border:0;background:transparent;font:inherit;font-size:15px;font-weight:500;color:var(--text-secondary);min-width:44px;height:36px;padding:0 12px;border-radius:11px;cursor:pointer}
   .cur button[aria-pressed="true"]{background:var(--surface);color:var(--ink);font-weight:700;box-shadow:0 1px 2px rgba(31,42,55,.1)}
@@ -272,17 +286,24 @@
   <symbol id="logo-art" viewBox="0 0 52 52"><g fill="none" stroke-linecap="round"><path d="M8 12a6 6 0 0 1 6-6h16a6 6 0 0 1 6 6v10a6 6 0 0 1-6 6H16l-6 5v-6.2A6 6 0 0 1 8 22z" fill="#2F5D8A"/><path d="M14 13h14M14 18h10" stroke="#E4E9F0" stroke-width="2.4"/><path d="M44 26a6 6 0 0 0-6-6H24a6 6 0 0 0-6 6v8a6 6 0 0 0 6 6h12l6 5v-5.6A6 6 0 0 0 44 34z" fill="#1F2A37" stroke="#E4E9F0" stroke-width="2.2" stroke-linejoin="round"/><path d="M24 28h12M24 33h8" stroke="#D9C6A5" stroke-width="2.4"/></g></symbol>
   <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
   <symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></symbol>
+  <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></symbol>
 </defs></svg>
 
 <header class="topbar">
   <div class="wrap">
-    <a class="brand" href="./?lang=he" aria-label="LS Duet, דף הבית"><div class="logo"><svg><use href="#logo-art"/></svg></div><span>LS Duet</span></a>
+    <div class="bar-start">
+      <a class="brand" id="home-link" href="./"><div class="logo"><svg><use href="#logo-art"/></svg></div><span>LS Duet</span></a>
+      <a class="back-link" id="back-link" href="./" data-a="back"><svg class="i"><use href="#i-arrow-left"/></svg><span data-t="back"></span></a>
+    </div>
     <div class="bar-end">
-      <div class="cur" role="group" aria-label="מטבע">
+      <div class="cur" role="group" data-a="cur-label">
         <button type="button" data-cur="ils" aria-pressed="true">₪</button>
         <button type="button" data-cur="usd" aria-pressed="false">$</button>
       </div>
-      <a class="btn btn-primary btn-sm hide-sm" href="#contact" data-contact>דברו איתנו</a>
+      <div class="lang-menu"><button type="button" class="lang-btn" id="lang-btn" aria-haspopup="true" aria-expanded="false"><svg class="i"><use href="#i-globe"/></svg><span data-t="pagelang"></span><svg class="i"><use href="#i-chevron"/></svg></button><div class="lang-list" id="lang-list" hidden><a href="?lang=en" data-lang="en" lang="en">English</a><a href="?lang=he" data-lang="he" lang="he" dir="rtl">עברית</a></div></div>
+      <a class="btn btn-primary btn-sm hide-sm" href="#contact" data-contact data-t="talk-to-us"></a>
     </div>
   </div>
 </header>
@@ -291,21 +312,21 @@
 <section class="hero">
   <div class="wrap">
     <div>
-      <span class="pill"><span class="dot"></span>מחירון לעסקים ולארגונים</span>
-      <h1>משלמים רק על מה שכל עובד צריך</h1>
-      <p class="tagline">שלושה חלקים, אפליקציה אחת. <b>Chat</b> לוואטסאפ מתורגם, <b>Talk</b> לשיחות ופגישות פנים אל פנים, ו-<b>Meet</b> לשיחות וידאו מתורגמות. לכל עובד בוחרים את החלקים שלו.</p>
+      <span class="pill"><span class="dot"></span><span data-t="hero-pill"></span></span>
+      <h1 data-t="hero-h1"></h1>
+      <p class="tagline" data-h="hero-tag"></p>
       <div class="hero-facts">
-        <span class="fact"><svg class="i"><use href="#i-users"/></svg>מחיר לעובד לחודש</span>
-        <span class="fact"><svg class="i"><use href="#i-languages"/></svg>33 שפות</span>
-        <span class="fact"><svg class="i"><use href="#i-file"/></svg>חשבונית חודשית</span>
+        <span class="fact"><svg class="i"><use href="#i-users"/></svg><span data-t="fact-1"></span></span>
+        <span class="fact"><svg class="i"><use href="#i-languages"/></svg><span data-t="fact-2"></span></span>
+        <span class="fact"><svg class="i"><use href="#i-file"/></svg><span data-t="fact-3"></span></span>
       </div>
       <div class="hero-cta">
-        <a class="btn btn-primary" href="#calc"><svg class="i"><use href="#i-list"/></svg>חשבו את המחיר לצוות</a>
-        <a class="btn btn-outline" href="#plans">מה בכל חלק</a>
+        <a class="btn btn-primary" href="#calc"><svg class="i"><use href="#i-list"/></svg><span data-t="hero-calc"></span></a>
+        <a class="btn btn-outline" href="#plans" data-t="hero-plans"></a>
       </div>
     </div>
     <div class="visual">
-      <img class="photo" src="img/hero.webp" alt="קבוצת אנשים מכמה מדינות מצטלמים יחד בשוק" />
+      <img class="photo" src="img/hero.webp" data-alt="alt-hero" alt="" />
       <div class="stack-cards" aria-hidden="true">
         <div class="mini"><span class="tile t-ink"><svg class="i"><use href="#i-message"/></svg></span>Chat<small data-p="chat"></small></div>
         <div class="mini"><span class="tile t-accent"><svg class="i"><use href="#i-mic"/></svg></span>Talk<small data-p="talkAlone"></small></div>
@@ -318,96 +339,70 @@
 <section class="sec white" id="plans">
   <div class="wrap">
     <div class="head">
-      <span class="pill"><span class="dot"></span>החלקים</span>
-      <h2>בונים לכל עובד את החבילה שלו</h2>
-      <p>המחירים לעובד לחודש, לפני מע״מ. <bdi>Meet</bdi> מתווסף תמיד ל-<bdi>Chat</bdi> או ל-<bdi>Talk</bdi>.</p>
+      <span class="pill"><span class="dot"></span><span data-t="plans-pill"></span></span>
+      <h2 data-t="plans-h2"></h2>
+      <p data-h="plans-p"></p>
     </div>
 
     <div class="plans">
       <article class="plan">
         <div class="p-media">
-          <img class="ph" src="img/management.webp" alt="מנהל מחייך עם כוס קפה על רקע הים" />
-          <img class="shot" src="img/wa-he.jpg" alt="מסך הגדרות התרגום האוטומטי באפליקציה" />
-          <span class="tag">הבסיס</span>
+          <img class="ph" src="img/management.webp" data-alt="alt-chat" alt="" />
+          <img class="shot" src="img/wa-he.jpg" data-alt="alt-chat-shot" alt="" />
+          <span class="tag" data-t="chat-tag"></span>
         </div>
         <div class="p-body">
-          <div class="p-name"><span class="tile t-ink"><svg class="i"><use href="#i-message"/></svg></span><div><h3>Chat</h3><span>וואטסאפ מתורגם</span></div></div>
-          <p class="p-desc">כל שיחות הוואטסאפ שלכם, מתורגמות בשני הכיוונים. כותבים בשפה שלכם, ואיש הקשר קורא בשלו.</p>
-          <div class="price"><span class="amt" data-p="chat"></span><span class="per">לעובד לחודש</span></div>
-          <p class="p-alt">כולל את כל יכולות הוואטסאפ, ב-33 שפות.</p>
-          <ul class="p-list">
-            <li><svg class="i"><use href="#i-circle-check"/></svg><span><b>תרגום בשני הכיוונים</b>, בהודעות פרטיות ובקבוצות</span></li>
-            <li><svg class="i"><use href="#i-circle-check"/></svg><span><b>קבוצות רב-לשוניות:</b> שפה לקבוצה, ותרגום לכל שולח לפי השפה שלו</span></li>
-            <li><svg class="i"><use href="#i-circle-check"/></svg><span><b>שפה ואזור זמן</b> לכל איש קשר, ורואים מה השעה אצלו</span></li>
-            <li><svg class="i"><use href="#i-circle-check"/></svg><span><b>תזמון הודעות</b> לפי השעון של הנמען, בתרגום שאישרתם</span></li>
-            <li><svg class="i"><use href="#i-circle-check"/></svg><span><b>עריכת התרגום</b> לפני שהוא נשלח</span></li>
-            <li><svg class="i"><use href="#i-circle-check"/></svg><span><b>מילון מונחים</b> כללי ולכל איש קשר, לשמות ולמונחים מקצועיים</span></li>
-            <li><svg class="i"><use href="#i-circle-check"/></svg><span><b>הודעת היכרות אוטומטית</b> שמסבירה לאיש הקשר שההודעות מתורגמות</span></li>
-            <li><svg class="i"><use href="#i-circle-check"/></svg><span><b>מסנן ״מתורגמות בלבד״</b> והתראות רק על שיחות מתורגמות</span></li>
-            <li><svg class="i"><use href="#i-circle-check"/></svg><span><b>חיבור בקוד זיווג</b> ו<b>ייבוא אנשי קשר</b> בלחיצה אחת</span></li>
-          </ul>
-          <div class="p-modes"><span class="mode"><svg class="i"><use href="#i-type"/></svg>טקסט</span><span class="mode"><svg class="i"><use href="#i-phone"/></svg>אפליקציה בטלפון</span></div>
+          <div class="p-name"><span class="tile t-ink"><svg class="i"><use href="#i-message"/></svg></span><div><h3>Chat</h3><span data-t="chat-sub"></span></div></div>
+          <p class="p-desc" data-t="chat-desc"></p>
+          <div class="price"><span class="amt" data-p="chat"></span><span class="per" data-t="per"></span></div>
+          <p class="p-alt" data-t="chat-alt"></p>
+          <ul class="p-list" data-list="chat-list"></ul>
+          <div class="p-modes"><span class="mode"><svg class="i"><use href="#i-type"/></svg><span data-t="m-text"></span></span><span class="mode"><svg class="i"><use href="#i-phone"/></svg><span data-t="m-phone"></span></span></div>
         </div>
       </article>
 
       <article class="plan feat">
         <div class="p-media">
-          <img class="ph" src="img/absorption.webp" alt="משפחה וסבתא מצטלמים יחד בפארק" />
-          <img class="shot" src="img/f2f-he.jpg" alt="מסך פתיחת שיחה מתורגמת באפליקציה" />
-          <span class="tag dark">הכי משתלם עם Chat</span>
+          <img class="ph" src="img/absorption.webp" data-alt="alt-talk" alt="" />
+          <img class="shot" src="img/f2f-he.jpg" data-alt="alt-talk-shot" alt="" />
+          <span class="tag dark" data-t="talk-tag"></span>
         </div>
         <div class="p-body">
-          <div class="p-name"><span class="tile t-accent"><svg class="i"><use href="#i-mic"/></svg></span><div><h3>Talk</h3><span>שיחות ופגישות פנים אל פנים</span></div></div>
-          <p class="p-desc">מדברים או מתכתבים בזמן אמת, וכל צד שומע וקורא בשפה שלו. מול טלפון אחד, בחדר הישיבות או בקישור מכל מקום.</p>
-          <div class="price"><span class="amt" data-p="talkAlone"></span><span class="per">לעובד לחודש</span></div>
-          <p class="p-alt">רק <b data-p="talkWithChat"></b> לעובד לחודש כשמצרפים אותו ל-<b>Chat</b>.</p>
-          <ul class="p-list">
-            <li><svg class="i"><use href="#i-circle-check"/></svg><span><b>שיחה פנים אל פנים</b> מול טלפון אחד, בדלפק, בשטח או ליד המטופל</span></li>
-            <li><svg class="i"><use href="#i-circle-check"/></svg><span><b>התכתבות מתורגמת חיה:</b> שיחה פתוחה בכתב, כל צד כותב בשפה שלו והצד השני קורא מיד בשלו</span></li>
-            <li><svg class="i"><use href="#i-circle-check"/></svg><span><b>שיחה בקישור:</b> הצד השני פותח קישור בטלפון שלו ומדבר מכל מקום</span></li>
-            <li><svg class="i"><use href="#i-circle-check"/></svg><span><b>תמלול פגישה בחדר:</b> טלפון אחד על השולחן מקשיב לכולם</span></li>
-            <li><svg class="i"><use href="#i-circle-check"/></svg><span><b>תמלול חי לפי דוברים</b>, מתורגם לשפה שלכם</span></li>
-            <li><svg class="i"><use href="#i-circle-check"/></svg><span><b>סיכום פגישה</b> שנשלח לכל משתתף בוואטסאפ, בשפה שבה דיבר</span></li>
-            <li><svg class="i"><use href="#i-circle-check"/></svg><span><b>מילון מונחים</b> ששומר על שמות מותגים ומונחים מקצועיים מדויקים</span></li>
-            <li><svg class="i"><use href="#i-circle-check"/></svg><span><b>קול וטקסט ב-26 שפות</b>, ושאר השפות בטקסט</span></li>
-          </ul>
-          <div class="p-modes"><span class="mode"><svg class="i"><use href="#i-audio"/></svg>קול וטקסט</span><span class="mode"><svg class="i"><use href="#i-phone"/></svg>טלפון ומחשב</span></div>
+          <div class="p-name"><span class="tile t-accent"><svg class="i"><use href="#i-mic"/></svg></span><div><h3>Talk</h3><span data-t="talk-sub"></span></div></div>
+          <p class="p-desc" data-t="talk-desc"></p>
+          <div class="price"><span class="amt" data-p="talkAlone"></span><span class="per" data-t="per"></span></div>
+          <p class="p-alt" data-h="talk-alt"></p>
+          <ul class="p-list" data-list="talk-list"></ul>
+          <div class="p-modes"><span class="mode"><svg class="i"><use href="#i-audio"/></svg><span data-t="m-voice"></span></span><span class="mode"><svg class="i"><use href="#i-phone"/></svg><span data-t="m-phone-pc"></span></span></div>
         </div>
       </article>
 
       <article class="plan">
         <div class="p-media">
-          <img class="ph" src="img/meet-desk.jpg" alt="שיחת וידאו במחשב נייד, עם חלון התרגום החי של LS Duet" />
-          <span class="tag">תוסף</span>
+          <img class="ph" src="img/meet-desk.jpg" data-alt="alt-meet" alt="" />
+          <span class="tag" data-t="meet-tag"></span>
         </div>
         <div class="p-body">
-          <div class="p-name"><span class="tile t-sand"><svg class="i"><use href="#i-video"/></svg></span><div><h3>Meet</h3><span>שיחות וידאו מתורגמות</span></div></div>
-          <p class="p-desc">תרגום קולי בתוך <bdi>Zoom</bdi>, <bdi>Teams</bdi> ו-<bdi>Google Meet</bdi>. כל משתתף מדבר בשפה שלו ושומע את האחרים בשלו.</p>
-          <div class="price"><span class="amt" data-p="meet"></span><span class="per">לעובד לחודש</span></div>
-          <p class="p-alt"><b>כולל עד 4 שעות תרגום קולי</b> לעובד בחודש.</p>
-          <ul class="p-list">
-            <li><svg class="i"><use href="#i-circle-check"/></svg><span><b>עובד בתוך הכלים שלכם:</b> <bdi>Zoom</bdi>, <bdi>Microsoft Teams</bdi> ו-<bdi>Google Meet</bdi></span></li>
-            <li><svg class="i"><use href="#i-circle-check"/></svg><span><b>עד 4 שעות תרגום קולי חי בחודש</b>, כל אחד שומע את השיחה בשפה שלו</span></li>
-            <li><svg class="i"><use href="#i-circle-check"/></svg><span><b>קול נפרד לכל דובר</b>, כך שתמיד ברור מי מדבר</span></li>
-            <li><svg class="i"><use href="#i-circle-check"/></svg><span><b>תמלול חי על המסך</b>, עם שם הדובר והשפה שלו</span></li>
-            <li><svg class="i"><use href="#i-circle-check"/></svg><span><b>סיכום השיחה</b> בסוף, בשפה שלכם</span></li>
-            <li><svg class="i"><use href="#i-circle-check"/></svg><span><b>במחשב, בדפדפן</b> <bdi>Chrome</bdi> או <bdi>Edge</bdi>, בלי התקנה בצד השני</span></li>
-          </ul>
-          <div class="p-modes"><span class="mode"><svg class="i"><use href="#i-audio"/></svg>קול וטקסט</span><span class="mode sand"><svg class="i"><use href="#i-monitor"/></svg>מחשב</span></div>
+          <div class="p-name"><span class="tile t-sand"><svg class="i"><use href="#i-video"/></svg></span><div><h3>Meet</h3><span data-t="meet-sub"></span></div></div>
+          <p class="p-desc" data-h="meet-desc"></p>
+          <div class="price"><span class="amt" data-p="meet"></span><span class="per" data-t="per"></span></div>
+          <p class="p-alt" data-h="meet-alt"></p>
+          <ul class="p-list" data-list="meet-list"></ul>
+          <div class="p-modes"><span class="mode"><svg class="i"><use href="#i-audio"/></svg><span data-t="m-voice"></span></span><span class="mode sand"><svg class="i"><use href="#i-monitor"/></svg><span data-t="m-pc"></span></span></div>
         </div>
       </article>
     </div>
 
     <div class="bundle">
       <div class="b-text">
-        <span class="pill"><span class="dot"></span>החבילה המלאה</span>
-        <h3>כל שלושת החלקים לעובד אחד</h3>
-        <p>וואטסאפ, שיחות ופגישות פנים אל פנים, ושיחות וידאו, הכל מתורגם. מתאים למנהלים ולאנשי מכירות שמדברים עם כל העולם.</p>
+        <span class="pill"><span class="dot"></span><span data-t="b-pill"></span></span>
+        <h3 data-t="b-h3"></h3>
+        <p data-t="b-p"></p>
         <div class="b-sum">
           <span class="b-part"><small>Chat</small><b data-p="chat"></b></span><span class="b-op">+</span>
-          <span class="b-part"><small>Talk עם Chat</small><b data-p="talkWithChat"></b></span><span class="b-op">+</span>
+          <span class="b-part"><small data-t="b-talk"></small><b data-p="talkWithChat"></b></span><span class="b-op">+</span>
           <span class="b-part"><small>Meet</small><b data-p="meet"></b></span><span class="b-op">=</span>
-          <span class="b-total"><small>לעובד לחודש</small><b data-p="all"></b></span>
+          <span class="b-total"><small data-t="per"></small><b data-p="all"></b></span>
         </div>
       </div>
       <div class="b-media"><img src="img/workers.webp" alt="" /></div>
@@ -418,40 +413,40 @@
 <section class="sec" id="calc">
   <div class="wrap">
     <div class="head">
-      <span class="pill"><span class="dot"></span>מחשבון</span>
-      <h2>כמה זה יעלה לצוות שלכם?</h2>
-      <p>בוחרים כמה עובדים יקבלו כל חלק. <bdi>Talk</bdi> מחושב במחיר המוזל לכל עובד שיש לו גם <bdi>Chat</bdi>.</p>
+      <span class="pill"><span class="dot"></span><span data-t="calc-pill"></span></span>
+      <h2 data-t="calc-h2"></h2>
+      <p data-h="calc-p"></p>
     </div>
     <div class="calc">
       <div class="c-in">
-        <div class="presets" aria-label="דוגמאות">
-          <button type="button" data-set="10,0,0">צוות וואטסאפ, 10</button>
-          <button type="button" data-set="20,8,0">משק עם עובדים זרים</button>
-          <button type="button" data-set="12,12,4">חברת מכירות</button>
+        <div class="presets" data-a="presets-label">
+          <button type="button" data-set="10,0,0" data-t="preset-1"></button>
+          <button type="button" data-set="20,8,0" data-t="preset-2"></button>
+          <button type="button" data-set="12,12,4" data-t="preset-3"></button>
         </div>
         <div class="c-row">
           <span class="tile t-ink"><svg class="i"><use href="#i-message"/></svg></span>
-          <div class="lbl"><b>Chat</b><span data-p="chat" data-suffix=" לעובד"></span></div>
-          <div class="step"><button type="button" data-d="-1" data-k="chat" aria-label="פחות Chat">−</button><input id="n-chat" inputmode="numeric" aria-label="עובדים עם Chat" value="10" /><button type="button" data-d="1" data-k="chat" aria-label="עוד Chat">+</button></div>
+          <div class="lbl"><b>Chat</b><span data-p="chat" data-suffix="sfx-per-emp"></span></div>
+          <div class="step"><button type="button" data-d="-1" data-k="chat" data-a="a-less-chat">−</button><input id="n-chat" inputmode="numeric" data-a="a-n-chat" value="10" /><button type="button" data-d="1" data-k="chat" data-a="a-more-chat">+</button></div>
         </div>
         <div class="c-row">
           <span class="tile t-accent"><svg class="i"><use href="#i-mic"/></svg></span>
-          <div class="lbl"><b>Talk</b><span><span data-p="talkAlone"></span> לבד · <span data-p="talkWithChat"></span> עם Chat</span></div>
-          <div class="step"><button type="button" data-d="-1" data-k="talk" aria-label="פחות Talk">−</button><input id="n-talk" inputmode="numeric" aria-label="עובדים עם Talk" value="4" /><button type="button" data-d="1" data-k="talk" aria-label="עוד Talk">+</button></div>
+          <div class="lbl"><b>Talk</b><span><span data-p="talkAlone"></span> <span data-t="c-alone"></span> · <span data-p="talkWithChat"></span> <span data-t="c-with"></span></span></div>
+          <div class="step"><button type="button" data-d="-1" data-k="talk" data-a="a-less-talk">−</button><input id="n-talk" inputmode="numeric" data-a="a-n-talk" value="4" /><button type="button" data-d="1" data-k="talk" data-a="a-more-talk">+</button></div>
         </div>
         <div class="c-row">
           <span class="tile t-sand"><svg class="i"><use href="#i-video"/></svg></span>
-          <div class="lbl"><b>Meet</b><span data-p="meet" data-suffix=" לעובד, תוסף"></span></div>
-          <div class="step"><button type="button" data-d="-1" data-k="meet" aria-label="פחות Meet">−</button><input id="n-meet" inputmode="numeric" aria-label="עובדים עם Meet" value="1" /><button type="button" data-d="1" data-k="meet" aria-label="עוד Meet">+</button></div>
+          <div class="lbl"><b>Meet</b><span data-p="meet" data-suffix="sfx-addon"></span></div>
+          <div class="step"><button type="button" data-d="-1" data-k="meet" data-a="a-less-meet">−</button><input id="n-meet" inputmode="numeric" data-a="a-n-meet" value="1" /><button type="button" data-d="1" data-k="meet" data-a="a-more-meet">+</button></div>
         </div>
         <p class="c-warn" id="c-warn" hidden></p>
       </div>
       <div class="c-out" aria-live="polite">
-        <h3>לחודש, לפני מע״מ</h3>
+        <h3 data-t="c-month"></h3>
         <div class="c-big" id="c-net"></div>
         <div class="c-sub" id="c-gross"></div>
         <ul class="c-lines" id="c-lines"></ul>
-        <a class="btn" href="#contact" data-contact="calc">קבלו הצעה מסודרת</a>
+        <a class="btn" href="#contact" data-contact="calc" data-t="c-quote"></a>
       </div>
     </div>
   </div>
@@ -460,12 +455,12 @@
 <section class="sec white" id="compare">
   <div class="wrap">
     <div class="head">
-      <span class="pill"><span class="dot"></span>השוואה</span>
-      <h2>מה כלול בכל חלק</h2>
+      <span class="pill"><span class="dot"></span><span data-t="cmp-pill"></span></span>
+      <h2 data-t="cmp-h2"></h2>
     </div>
     <div class="cmp scroll">
       <table>
-        <thead><tr><th>יכולת</th><th class="m">Chat</th><th class="m">Talk</th><th class="m">Meet</th></tr></thead>
+        <thead><tr><th data-t="cmp-col"></th><th class="m">Chat</th><th class="m">Talk</th><th class="m">Meet</th></tr></thead>
         <tbody id="cmp-body"></tbody>
       </table>
     </div>
@@ -475,25 +470,25 @@
 <section class="sec" id="terms">
   <div class="wrap">
     <div class="head">
-      <span class="pill"><span class="dot"></span>איך מחייבים</span>
-      <h2>פשוט, חודשי, לפי מספר העובדים</h2>
+      <span class="pill"><span class="dot"></span><span data-t="t-pill"></span></span>
+      <h2 data-t="t-h2"></h2>
     </div>
     <div class="terms">
-      <div class="term"><span class="tile t-ink"><svg class="i"><use href="#i-users"/></svg></span><h3>משלמים לפי מושבים</h3><p>קונים מספר מושבים לכל חלק, ומחלקים אותם לעובדים. כל עובד מקבל בדיוק את החלקים שלו.</p></div>
-      <div class="term"><span class="tile t-accent"><svg class="i"><use href="#i-contact"/></svg></span><h3>מוסיפים עובדים בכל רגע</h3><p>עובד חדש מקבל גישה מיד. ההפרש על החלק היחסי של החודש מתווסף לחיוב הבא.</p></div>
-      <div class="term"><span class="tile t-sand"><svg class="i"><use href="#i-file"/></svg></span><h3>חשבונית מס חודשית</h3><p>חיוב חודשי מראש עם חשבונית מס. המחירים לפני מע״מ, ובישראל מתווסף מע״מ של 18%.</p></div>
+      <div class="term"><span class="tile t-ink"><svg class="i"><use href="#i-users"/></svg></span><h3 data-t="t1-h"></h3><p data-t="t1-p"></p></div>
+      <div class="term"><span class="tile t-accent"><svg class="i"><use href="#i-contact"/></svg></span><h3 data-t="t2-h"></h3><p data-t="t2-p"></p></div>
+      <div class="term"><span class="tile t-sand"><svg class="i"><use href="#i-file"/></svg></span><h3 data-t="t3-h"></h3><p data-t="t3-p"></p></div>
     </div>
-    <p class="fine">המחירים בתוקף לדצמבר 2026. שינוי מחיר ללקוח קיים נכנס לתוקף רק אחרי הודעה של 30 יום מראש.</p>
+    <p class="fine" data-t="fine"></p>
   </div>
 </section>
 
 <section class="sec white" id="contact">
   <div class="wrap">
     <div class="cta">
-      <h2>נרכיב יחד את החבילה לצוות שלכם</h2>
-      <p>ספרו לנו כמה עובדים יש לכם, באילו שפות הם מדברים ואיך אתם מתקשרים איתם, ונחזור אליכם עם הצעה.</p>
-      <a class="btn" href="#contact" data-contact><svg class="i"><use href="#i-send"/></svg>דברו איתנו</a>
-      <span class="mail">או כתבו ל-<a href="mailto:info@lifesync-connect.com" dir="ltr">info@lifesync-connect.com</a></span>
+      <h2 data-t="cta-h2"></h2>
+      <p data-t="cta-p"></p>
+      <a class="btn" href="#contact" data-contact><svg class="i"><use href="#i-send"/></svg><span data-t="talk-to-us"></span></a>
+      <span class="mail"><span data-t="cta-mail"></span><a href="mailto:info@lifesync-connect.com" dir="ltr">info@lifesync-connect.com</a></span>
     </div>
   </div>
 </section>
@@ -501,90 +496,380 @@
 
 <dialog class="cf" id="cf" aria-labelledby="cf-title">
   <div class="cf-in">
-    <button type="button" class="cf-x" id="cf-x"><svg class="i"><use href="#i-x"/></svg></button>
+    <button type="button" class="cf-x" id="cf-x" data-a="close"><svg class="i"><use href="#i-x"/></svg></button>
     <div id="cf-form-wrap">
       <div class="tile t-ink"><svg class="i"><use href="#i-mail"/></svg></div>
-      <h2 id="cf-title"></h2>
-      <p class="cf-sub" id="cf-sub"></p>
+      <h2 id="cf-title" data-t="cf-title"></h2>
+      <p class="cf-sub" data-t="cf-sub"></p>
       <form id="cf-form" novalidate>
-        <label><span>שם מלא</span><input name="name" required maxlength="100" autocomplete="name"></label>
-        <label><span>אימייל</span><input name="email" type="email" required maxlength="200" autocomplete="email" dir="ltr"></label>
-        <label><span><span>טלפון</span> <small>(לא חובה)</small></span><input name="phone" type="tel" maxlength="40" autocomplete="tel" dir="ltr"></label>
-        <label><span><span>חברה או ארגון</span> <small>(לא חובה)</small></span><input name="company" maxlength="120" autocomplete="organization"></label>
-        <label class="full"><span>הודעה</span><textarea name="message" required maxlength="4000" dir="auto"></textarea></label>
+        <label><span data-t="cf-name"></span><input name="name" required maxlength="100" autocomplete="name"></label>
+        <label><span data-t="cf-email"></span><input name="email" type="email" required maxlength="200" autocomplete="email" dir="ltr"></label>
+        <label><span><span data-t="cf-phone"></span> <small data-t="cf-opt"></small></span><input name="phone" type="tel" maxlength="40" autocomplete="tel" dir="ltr"></label>
+        <label><span><span data-t="cf-company"></span> <small data-t="cf-opt"></small></span><input name="company" maxlength="120" autocomplete="organization"></label>
+        <label class="full"><span data-t="cf-msg"></span><textarea name="message" required maxlength="4000" dir="auto"></textarea></label>
         <div class="hp" aria-hidden="true"><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div>
         <p class="cf-err" id="cf-err" role="alert" hidden></p>
-        <button type="submit" class="btn btn-primary cf-send" id="cf-send"><svg class="i"><use href="#i-send"/></svg><span>שליחה</span></button>
+        <button type="submit" class="btn btn-primary cf-send" id="cf-send"><svg class="i"><use href="#i-send"/></svg><span data-t="cf-send"></span></button>
       </form>
     </div>
     <div class="cf-done" id="cf-done" hidden>
       <svg class="i"><use href="#i-circle-check"/></svg>
-      <h2>תודה, ההודעה נשלחה</h2>
+      <h2 data-t="cf-ok"></h2>
       <p class="cf-sub" id="cf-ok-p"></p>
-      <button type="button" class="btn btn-primary" id="cf-ok-close"><span>סגירה</span></button>
+      <button type="button" class="btn btn-primary" id="cf-ok-close"><span data-t="close"></span></button>
     </div>
   </div>
 </dialog>
 
 <footer>
   <div class="wrap">
-    <div class="f-brand"><div class="logo"><svg><use href="#logo-art"/></svg></div><div><b>LS Duet</b><small>חבילת שפה אחת לכל התקשורת שלכם</small></div></div>
-    <nav><a href="./?lang=he">דף הבית</a><a href="privacy-policy.html">מדיניות פרטיות</a><a href="delete-account.html">מחיקת חשבון</a><a href="mailto:info@lifesync-connect.com" dir="ltr">info@lifesync-connect.com</a></nav>
+    <div class="f-brand"><div class="logo"><svg><use href="#logo-art"/></svg></div><div><b>LS Duet</b><small data-t="f-tag"></small></div></div>
+    <nav><a href="./" id="f-home" data-t="f-home"></a><a href="privacy-policy.html" data-t="f-priv"></a><a href="delete-account.html" data-t="f-del"></a><a href="mailto:info@lifesync-connect.com" dir="ltr">info@lifesync-connect.com</a></nav>
     <div class="by">by BEST-IT © 2026</div>
   </div>
 </footer>
 
 <script>
 {
+  // Prices: the only place to change them. Per employee per month, before VAT.
   const PRICES = {
     ils: { chat: 95, talkAlone: 95, talkWithChat: 75, meet: 375, sym: '₪' },
     usd: { chat: 25, talkAlone: 25, talkWithChat: 20, meet: 100, sym: '$' },
   };
   const VAT = 0.18;
-  let cur = 'ils';
-  try { if (localStorage.getItem('lsd-cur') === 'usd') cur = 'usd'; } catch (e) {}
+  const LANGS = ['en', 'he'];
 
-  const fmt = (n) => {
-    const p = PRICES[cur];
-    const s = Math.round(n).toLocaleString('he-IL');
-    return cur === 'ils' ? '₪' + s : '$' + s;
+  // Copy. English is the default page language, ?lang=he opens Hebrew (same as the home page).
+  const T = {
+    en: {
+      'page-title': 'LS Duet · Pricing',
+      pagelang: 'English',
+      back: 'Back to home',
+      'cur-label': 'Currency',
+      'talk-to-us': 'Talk to us',
+      'hero-pill': 'Pricing for businesses and organizations',
+      'hero-h1': 'Pay only for what each employee needs',
+      'hero-tag': 'Three parts, one app. <b>Chat</b> for translated WhatsApp, <b>Talk</b> for face-to-face conversations and meetings, and <b>Meet</b> for translated video calls. You choose the parts for each employee.',
+      'fact-1': 'Price per employee per month',
+      'fact-2': '33 languages',
+      'fact-3': 'Monthly invoice',
+      'hero-calc': 'Work out the price for your team',
+      'hero-plans': 'What each part includes',
+      'alt-hero': 'A group of people from several countries posing together at a market',
+      'plans-pill': 'The parts',
+      'plans-h2': 'Build each employee their own package',
+      'plans-p': 'Prices per employee per month, before VAT. <bdi>Meet</bdi> is always added on top of <bdi>Chat</bdi> or <bdi>Talk</bdi>.',
+      'alt-chat': 'A smiling manager with a cup of coffee by the sea',
+      'alt-chat-shot': 'The automatic translation settings screen in the app',
+      'chat-tag': 'The base',
+      'chat-sub': 'Translated WhatsApp',
+      'chat-desc': 'All your WhatsApp chats, translated both ways. You write in your language, and your contact reads in theirs.',
+      per: 'per employee / month',
+      'chat-alt': 'Includes everything WhatsApp can do, in 33 languages.',
+      'chat-list': [
+        '<b>Translation both ways</b>, in private chats and in groups',
+        '<b>Multilingual groups:</b> one language for the group, and translation for each sender in their own language',
+        '<b>Language and time zone</b> for each contact, so you see what time it is for them',
+        '<b>Scheduled messages</b> on the recipient’s clock, in the translation you approved',
+        '<b>Edit the translation</b> before it is sent',
+        '<b>Glossary</b>, general and per contact, for names and professional terms',
+        '<b>Automatic intro message</b> that tells the contact the messages are translated',
+        '<b>“Translated only” filter</b> and notifications only for translated chats',
+        '<b>Pairing-code connection</b> and <b>contact import</b> in one tap',
+      ],
+      'm-text': 'Text',
+      'm-phone': 'Phone app',
+      'alt-talk': 'A family and their grandmother posing together in a park',
+      'alt-talk-shot': 'The screen for starting a translated conversation in the app',
+      'talk-tag': 'Best value with Chat',
+      'talk-sub': 'Face-to-face conversations and meetings',
+      'talk-desc': 'Speak or write in real time, and each side hears and reads in their own language. On one phone, in the meeting room, or by link from anywhere.',
+      'talk-alt': 'Only <b data-p="talkWithChat"></b> per employee per month when you add it to <b>Chat</b>.',
+      'talk-list': [
+        '<b>Face-to-face conversation</b> on one phone, at the counter, in the field or at the patient’s bedside',
+        '<b>Live translated chat:</b> an open written conversation, each side writes in their language and the other reads it at once in theirs',
+        '<b>Conversation by link:</b> the other side opens a link on their own phone and talks from anywhere',
+        '<b>Room meeting transcription:</b> one phone on the table listens to everyone',
+        '<b>Live transcription by speaker</b>, translated into your language',
+        '<b>Meeting summary</b> sent to each participant on WhatsApp, in the language they spoke',
+        '<b>Glossary</b> that keeps brand names and professional terms accurate',
+        '<b>Voice and text in 26 languages</b>, and the rest in text',
+      ],
+      'm-voice': 'Voice and text',
+      'm-phone-pc': 'Phone and computer',
+      'alt-meet': 'A video call on a laptop, with the LS Duet live translation window',
+      'meet-tag': 'Add-on',
+      'meet-sub': 'Translated video calls',
+      'meet-desc': 'Voice translation inside <bdi>Zoom</bdi>, <bdi>Teams</bdi> and <bdi>Google Meet</bdi>. Each participant speaks their own language and hears the others in theirs.',
+      'meet-alt': '<b>Includes up to 4 hours of voice translation</b> per employee per month.',
+      'meet-list': [
+        '<b>Works inside your tools:</b> <bdi>Zoom</bdi>, <bdi>Microsoft Teams</bdi> and <bdi>Google Meet</bdi>',
+        '<b>Up to 4 hours of live voice translation a month</b>, everyone hears the call in their own language',
+        '<b>A separate voice for each speaker</b>, so it is always clear who is talking',
+        '<b>Live transcript on screen</b>, with the speaker’s name and language',
+        '<b>Call summary</b> at the end, in your language',
+        '<b>On a computer, in</b> <bdi>Chrome</bdi> or <bdi>Edge</bdi>, with nothing to install on the other side',
+      ],
+      'm-pc': 'Computer',
+      'b-pill': 'The full package',
+      'b-h3': 'All three parts for one employee',
+      'b-p': 'WhatsApp, face-to-face conversations and meetings, and video calls, all translated. Made for managers and salespeople who talk with the whole world.',
+      'b-talk': 'Talk with Chat',
+      'calc-pill': 'Calculator',
+      'calc-h2': 'What will it cost your team?',
+      'calc-p': 'Choose how many employees get each part. <bdi>Talk</bdi> is priced at the reduced rate for every employee who also has <bdi>Chat</bdi>.',
+      'presets-label': 'Examples',
+      'preset-1': 'WhatsApp team, 10',
+      'preset-2': 'Farm with foreign workers',
+      'preset-3': 'Sales company',
+      'sfx-per-emp': ' per employee',
+      'sfx-addon': ' per employee, add-on',
+      'c-alone': 'alone',
+      'c-with': 'with Chat',
+      'a-less-chat': 'Less Chat', 'a-more-chat': 'More Chat', 'a-n-chat': 'Employees with Chat',
+      'a-less-talk': 'Less Talk', 'a-more-talk': 'More Talk', 'a-n-talk': 'Employees with Talk',
+      'a-less-meet': 'Less Meet', 'a-more-meet': 'More Meet', 'a-n-meet': 'Employees with Meet',
+      'c-month': 'Per month, before VAT',
+      'c-quote': 'Get a proper quote',
+      'c-gross': ' including 18% VAT (Israel)',
+      'c-l-talk-with': 'Talk with Chat',
+      'c-l-talk-alone': 'Talk without Chat',
+      'c-none': 'No employees chosen yet',
+      'c-year': 'Per year, before VAT',
+      'c-warn': 'Meet is added to the same employee’s Chat or Talk, so the number of Meet employees can’t be higher than the number of employees with Chat or Talk.',
+      'cmp-pill': 'Comparison',
+      'cmp-h2': 'What each part includes',
+      'cmp-col': 'Feature',
+      'cmp-yes': 'Included',
+      'cmp-no': 'Not included',
+      cmp: [
+        'Messages',
+        ['Two-way translation of WhatsApp messages', 1, 0, 0],
+        ['Multilingual groups', 1, 0, 0],
+        ['Language and time zone for each contact', 1, 0, 0],
+        ['Scheduled messages on the recipient’s clock', 1, 0, 0],
+        ['Automatic intro message', 1, 0, 0],
+        'Conversations and meetings',
+        ['Face-to-face conversation on one phone', 0, 1, 0],
+        ['Live translated chat, in real time', 0, 1, 0],
+        ['Conversation by link, from anywhere', 0, 1, 0],
+        ['Room meeting transcription, by speaker', 0, 1, 0],
+        ['Voice translation inside Zoom, Teams and Google Meet', 0, 0, 1],
+        ['A separate voice for each speaker', 0, 0, 1],
+        'Shared',
+        ['Glossary', 1, 1, 1],
+        ['Summary after a meeting or call', 0, 1, 1],
+        ['33 languages in text, 26 of them in voice too', 1, 1, 1],
+      ],
+      't-pill': 'How billing works',
+      't-h2': 'Simple, monthly, by number of employees',
+      't1-h': 'Pay per seat',
+      't1-p': 'Buy a number of seats for each part and assign them to employees. Each employee gets exactly their own parts.',
+      't2-h': 'Add employees any time',
+      't2-p': 'A new employee gets access right away. The pro-rated difference for the rest of the month is added to the next bill.',
+      't3-h': 'Monthly tax invoice',
+      't3-p': 'Billed monthly in advance with a tax invoice. Prices are before VAT; in Israel 18% VAT is added.',
+      fine: 'Prices valid for December 2026. A price change for an existing customer takes effect only after 30 days’ notice.',
+      'cta-h2': 'Let’s put together the package for your team',
+      'cta-p': 'Tell us how many employees you have, which languages they speak and how you communicate with them, and we’ll get back to you with a quote.',
+      'cta-mail': 'or email ',
+      'cf-title': 'Talk to us about your team’s package',
+      'cf-sub': 'How many employees do you have, which languages do they speak, and which parts interest you?',
+      'cf-name': 'Full name', 'cf-email': 'Email', 'cf-phone': 'Phone', 'cf-company': 'Company or organization',
+      'cf-opt': '(optional)', 'cf-msg': 'Message', 'cf-send': 'Send', 'cf-sending': 'Sending…',
+      'cf-missing': 'Please fill in your name, a valid email and a message.',
+      'cf-fail': 'We couldn’t send your message. Please try again, or email us at ',
+      'cf-ok': 'Thanks, your message was sent',
+      'cf-ok-p': 'We’ll get back to you soon at ',
+      'cf-start': 'I’d like a quote for LS Duet.',
+      'cf-start-calc': 'I’d like a quote for: ',
+      'cf-calc-note': ' (calculator: {net} per month before VAT).',
+      close: 'Close',
+      'f-tag': 'One language package for all your communication',
+      'f-home': 'Home',
+      'f-priv': 'Privacy Policy',
+      'f-del': 'Delete Account',
+    },
+    he: {
+      'page-title': 'LS Duet · מחירון',
+      pagelang: 'עברית',
+      back: 'חזרה לדף הבית',
+      'cur-label': 'מטבע',
+      'talk-to-us': 'דברו איתנו',
+      'hero-pill': 'מחירון לעסקים ולארגונים',
+      'hero-h1': 'משלמים רק על מה שכל עובד צריך',
+      'hero-tag': 'שלושה חלקים, אפליקציה אחת. <b>Chat</b> לוואטסאפ מתורגם, <b>Talk</b> לשיחות ופגישות פנים אל פנים, ו-<b>Meet</b> לשיחות וידאו מתורגמות. לכל עובד בוחרים את החלקים שלו.',
+      'fact-1': 'מחיר לעובד לחודש',
+      'fact-2': '33 שפות',
+      'fact-3': 'חשבונית חודשית',
+      'hero-calc': 'חשבו את המחיר לצוות',
+      'hero-plans': 'מה בכל חלק',
+      'alt-hero': 'קבוצת אנשים מכמה מדינות מצטלמים יחד בשוק',
+      'plans-pill': 'החלקים',
+      'plans-h2': 'בונים לכל עובד את החבילה שלו',
+      'plans-p': 'המחירים לעובד לחודש, לפני מע״מ. <bdi>Meet</bdi> מתווסף תמיד ל-<bdi>Chat</bdi> או ל-<bdi>Talk</bdi>.',
+      'alt-chat': 'מנהל מחייך עם כוס קפה על רקע הים',
+      'alt-chat-shot': 'מסך הגדרות התרגום האוטומטי באפליקציה',
+      'chat-tag': 'הבסיס',
+      'chat-sub': 'וואטסאפ מתורגם',
+      'chat-desc': 'כל שיחות הוואטסאפ שלכם, מתורגמות בשני הכיוונים. כותבים בשפה שלכם, ואיש הקשר קורא בשלו.',
+      per: 'לעובד לחודש',
+      'chat-alt': 'כולל את כל יכולות הוואטסאפ, ב-33 שפות.',
+      'chat-list': [
+        '<b>תרגום בשני הכיוונים</b>, בהודעות פרטיות ובקבוצות',
+        '<b>קבוצות רב-לשוניות:</b> שפה לקבוצה, ותרגום לכל שולח לפי השפה שלו',
+        '<b>שפה ואזור זמן</b> לכל איש קשר, ורואים מה השעה אצלו',
+        '<b>תזמון הודעות</b> לפי השעון של הנמען, בתרגום שאישרתם',
+        '<b>עריכת התרגום</b> לפני שהוא נשלח',
+        '<b>מילון מונחים</b> כללי ולכל איש קשר, לשמות ולמונחים מקצועיים',
+        '<b>הודעת היכרות אוטומטית</b> שמסבירה לאיש הקשר שההודעות מתורגמות',
+        '<b>מסנן ״מתורגמות בלבד״</b> והתראות רק על שיחות מתורגמות',
+        '<b>חיבור בקוד זיווג</b> ו<b>ייבוא אנשי קשר</b> בלחיצה אחת',
+      ],
+      'm-text': 'טקסט',
+      'm-phone': 'אפליקציה בטלפון',
+      'alt-talk': 'משפחה וסבתא מצטלמים יחד בפארק',
+      'alt-talk-shot': 'מסך פתיחת שיחה מתורגמת באפליקציה',
+      'talk-tag': 'הכי משתלם עם Chat',
+      'talk-sub': 'שיחות ופגישות פנים אל פנים',
+      'talk-desc': 'מדברים או מתכתבים בזמן אמת, וכל צד שומע וקורא בשפה שלו. מול טלפון אחד, בחדר הישיבות או בקישור מכל מקום.',
+      'talk-alt': 'רק <b data-p="talkWithChat"></b> לעובד לחודש כשמצרפים אותו ל-<b>Chat</b>.',
+      'talk-list': [
+        '<b>שיחה פנים אל פנים</b> מול טלפון אחד, בדלפק, בשטח או ליד המטופל',
+        '<b>התכתבות מתורגמת חיה:</b> שיחה פתוחה בכתב, כל צד כותב בשפה שלו והצד השני קורא מיד בשלו',
+        '<b>שיחה בקישור:</b> הצד השני פותח קישור בטלפון שלו ומדבר מכל מקום',
+        '<b>תמלול פגישה בחדר:</b> טלפון אחד על השולחן מקשיב לכולם',
+        '<b>תמלול חי לפי דוברים</b>, מתורגם לשפה שלכם',
+        '<b>סיכום פגישה</b> שנשלח לכל משתתף בוואטסאפ, בשפה שבה דיבר',
+        '<b>מילון מונחים</b> ששומר על שמות מותגים ומונחים מקצועיים מדויקים',
+        '<b>קול וטקסט ב-26 שפות</b>, ושאר השפות בטקסט',
+      ],
+      'm-voice': 'קול וטקסט',
+      'm-phone-pc': 'טלפון ומחשב',
+      'alt-meet': 'שיחת וידאו במחשב נייד, עם חלון התרגום החי של LS Duet',
+      'meet-tag': 'תוסף',
+      'meet-sub': 'שיחות וידאו מתורגמות',
+      'meet-desc': 'תרגום קולי בתוך <bdi>Zoom</bdi>, <bdi>Teams</bdi> ו-<bdi>Google Meet</bdi>. כל משתתף מדבר בשפה שלו ושומע את האחרים בשלו.',
+      'meet-alt': '<b>כולל עד 4 שעות תרגום קולי</b> לעובד בחודש.',
+      'meet-list': [
+        '<b>עובד בתוך הכלים שלכם:</b> <bdi>Zoom</bdi>, <bdi>Microsoft Teams</bdi> ו-<bdi>Google Meet</bdi>',
+        '<b>עד 4 שעות תרגום קולי חי בחודש</b>, כל אחד שומע את השיחה בשפה שלו',
+        '<b>קול נפרד לכל דובר</b>, כך שתמיד ברור מי מדבר',
+        '<b>תמלול חי על המסך</b>, עם שם הדובר והשפה שלו',
+        '<b>סיכום השיחה</b> בסוף, בשפה שלכם',
+        '<b>במחשב, בדפדפן</b> <bdi>Chrome</bdi> או <bdi>Edge</bdi>, בלי התקנה בצד השני',
+      ],
+      'm-pc': 'מחשב',
+      'b-pill': 'החבילה המלאה',
+      'b-h3': 'כל שלושת החלקים לעובד אחד',
+      'b-p': 'וואטסאפ, שיחות ופגישות פנים אל פנים, ושיחות וידאו, הכל מתורגם. מתאים למנהלים ולאנשי מכירות שמדברים עם כל העולם.',
+      'b-talk': 'Talk עם Chat',
+      'calc-pill': 'מחשבון',
+      'calc-h2': 'כמה זה יעלה לצוות שלכם?',
+      'calc-p': 'בוחרים כמה עובדים יקבלו כל חלק. <bdi>Talk</bdi> מחושב במחיר המוזל לכל עובד שיש לו גם <bdi>Chat</bdi>.',
+      'presets-label': 'דוגמאות',
+      'preset-1': 'צוות וואטסאפ, 10',
+      'preset-2': 'משק עם עובדים זרים',
+      'preset-3': 'חברת מכירות',
+      'sfx-per-emp': ' לעובד',
+      'sfx-addon': ' לעובד, תוסף',
+      'c-alone': 'לבד',
+      'c-with': 'עם Chat',
+      'a-less-chat': 'פחות Chat', 'a-more-chat': 'עוד Chat', 'a-n-chat': 'עובדים עם Chat',
+      'a-less-talk': 'פחות Talk', 'a-more-talk': 'עוד Talk', 'a-n-talk': 'עובדים עם Talk',
+      'a-less-meet': 'פחות Meet', 'a-more-meet': 'עוד Meet', 'a-n-meet': 'עובדים עם Meet',
+      'c-month': 'לחודש, לפני מע״מ',
+      'c-quote': 'קבלו הצעה מסודרת',
+      'c-gross': ' כולל מע״מ 18%',
+      'c-l-talk-with': 'Talk עם Chat',
+      'c-l-talk-alone': 'Talk בלי Chat',
+      'c-none': 'עוד לא נבחרו עובדים',
+      'c-year': 'לשנה, לפני מע״מ',
+      'c-warn': 'Meet מתווסף ל-Chat או ל-Talk של אותו עובד, אז מספר עובדי Meet לא יכול לעבור את מספר העובדים עם Chat או Talk.',
+      'cmp-pill': 'השוואה',
+      'cmp-h2': 'מה כלול בכל חלק',
+      'cmp-col': 'יכולת',
+      'cmp-yes': 'כלול',
+      'cmp-no': 'לא כלול',
+      cmp: [
+        'הודעות',
+        ['תרגום הודעות וואטסאפ בשני הכיוונים', 1, 0, 0],
+        ['קבוצות רב-לשוניות', 1, 0, 0],
+        ['שפה ואזור זמן לכל איש קשר', 1, 0, 0],
+        ['תזמון הודעות לפי השעון של הנמען', 1, 0, 0],
+        ['הודעת היכרות אוטומטית', 1, 0, 0],
+        'שיחות ופגישות',
+        ['שיחה פנים אל פנים מול טלפון אחד', 0, 1, 0],
+        ['התכתבות מתורגמת חיה, בזמן אמת', 0, 1, 0],
+        ['שיחה בקישור, מכל מקום', 0, 1, 0],
+        ['תמלול פגישה בחדר, לפי דוברים', 0, 1, 0],
+        ['תרגום קולי בתוך Zoom, Teams ו-Google Meet', 0, 0, 1],
+        ['קול נפרד לכל דובר', 0, 0, 1],
+        'משותף',
+        ['מילון מונחים', 1, 1, 1],
+        ['סיכום אחרי פגישה או שיחה', 0, 1, 1],
+        ['33 שפות בטקסט, 26 מהן גם בקול', 1, 1, 1],
+      ],
+      't-pill': 'איך מחייבים',
+      't-h2': 'פשוט, חודשי, לפי מספר העובדים',
+      't1-h': 'משלמים לפי מושבים',
+      't1-p': 'קונים מספר מושבים לכל חלק, ומחלקים אותם לעובדים. כל עובד מקבל בדיוק את החלקים שלו.',
+      't2-h': 'מוסיפים עובדים בכל רגע',
+      't2-p': 'עובד חדש מקבל גישה מיד. ההפרש על החלק היחסי של החודש מתווסף לחיוב הבא.',
+      't3-h': 'חשבונית מס חודשית',
+      't3-p': 'חיוב חודשי מראש עם חשבונית מס. המחירים לפני מע״מ, ובישראל מתווסף מע״מ של 18%.',
+      fine: 'המחירים בתוקף לדצמבר 2026. שינוי מחיר ללקוח קיים נכנס לתוקף רק אחרי הודעה של 30 יום מראש.',
+      'cta-h2': 'נרכיב יחד את החבילה לצוות שלכם',
+      'cta-p': 'ספרו לנו כמה עובדים יש לכם, באילו שפות הם מדברים ואיך אתם מתקשרים איתם, ונחזור אליכם עם הצעה.',
+      'cta-mail': 'או כתבו ל-',
+      'cf-title': 'דברו איתנו על החבילה לצוות שלכם',
+      'cf-sub': 'כמה עובדים יש לכם, באילו שפות הם מדברים, ואילו חלקים מעניינים אתכם?',
+      'cf-name': 'שם מלא', 'cf-email': 'אימייל', 'cf-phone': 'טלפון', 'cf-company': 'חברה או ארגון',
+      'cf-opt': '(לא חובה)', 'cf-msg': 'הודעה', 'cf-send': 'שליחה', 'cf-sending': 'שולחים…',
+      'cf-missing': 'נא למלא שם, כתובת אימייל תקינה והודעה.',
+      'cf-fail': 'לא הצלחנו לשלוח את ההודעה. נסו שוב, או כתבו לנו ישירות ל-',
+      'cf-ok': 'תודה, ההודעה נשלחה',
+      'cf-ok-p': 'נחזור אליכם בהקדם לכתובת ',
+      'cf-start': 'אשמח להצעת מחיר עבור LS Duet.',
+      'cf-start-calc': 'אשמח להצעת מחיר עבור: ',
+      'cf-calc-note': ' (לפי המחשבון: {net} לחודש לפני מע״מ).',
+      close: 'סגירה',
+      'f-tag': 'חבילת שפה אחת לכל התקשורת שלכם',
+      'f-home': 'דף הבית',
+      'f-priv': 'מדיניות פרטיות',
+      'f-del': 'מחיקת חשבון',
+    },
   };
 
-  // Comparison rows: [label, chat, talk, meet]; a string row is a group title.
-  const ROWS = [
-    'הודעות',
-    ['תרגום הודעות וואטסאפ בשני הכיוונים', 1, 0, 0],
-    ['קבוצות רב-לשוניות', 1, 0, 0],
-    ['שפה ואזור זמן לכל איש קשר', 1, 0, 0],
-    ['תזמון הודעות לפי השעון של הנמען', 1, 0, 0],
-    ['הודעת היכרות אוטומטית', 1, 0, 0],
-    'שיחות ופגישות',
-    ['שיחה פנים אל פנים מול טלפון אחד', 0, 1, 0],
-    ['התכתבות מתורגמת חיה, בזמן אמת', 0, 1, 0],
-    ['שיחה בקישור, מכל מקום', 0, 1, 0],
-    ['תמלול פגישה בחדר, לפי דוברים', 0, 1, 0],
-    ['תרגום קולי בתוך Zoom, Teams ו-Google Meet', 0, 0, 1],
-    ['קול נפרד לכל דובר', 0, 0, 1],
-    'משותף',
-    ['מילון מונחים', 1, 1, 1],
-    ['סיכום אחרי פגישה או שיחה', 0, 1, 1],
-    ['33 שפות בטקסט, 26 מהן גם בקול', 1, 1, 1],
-  ];
-  const yes = '<svg class="i" aria-label="כלול"><use href="#i-circle-check"/></svg>';
-  const no = '<span class="no" aria-label="לא כלול">–</span>';
-  document.getElementById('cmp-body').innerHTML = ROWS.map((r) => typeof r === 'string'
-    ? '<tr><td class="grp" colspan="4">' + r + '</td></tr>'
-    : '<tr><td>' + r[0] + '</td>' + r.slice(1).map((v) => '<td class="m">' + (v ? yes : no) + '</td>').join('') + '</tr>').join('');
+  const q = new URLSearchParams(location.search).get('lang');
+  let lang = LANGS.includes(q) ? q : 'en';
+  let cur = lang === 'he' ? 'ils' : 'usd';
+  let curChosen = false;
+  try { const s = localStorage.getItem('lsd-cur'); if (s === 'usd' || s === 'ils') { cur = s; curChosen = true; } } catch (e) {}
+  const t = (k) => T[lang][k];
+
+  const fmt = (n) => {
+    const s = Math.round(n).toLocaleString(lang === 'he' ? 'he-IL' : 'en-US');
+    return PRICES[cur].sym + s;
+  };
 
   const inputs = { chat: document.getElementById('n-chat'), talk: document.getElementById('n-talk'), meet: document.getElementById('n-meet') };
   const val = (k) => Math.max(0, Math.min(9999, parseInt(inputs[k].value, 10) || 0));
+
+  function renderCompare() {
+    const yes = '<svg class="i" aria-label="' + t('cmp-yes') + '"><use href="#i-circle-check"/></svg>';
+    const no = '<span class="no" aria-label="' + t('cmp-no') + '">–</span>';
+    document.getElementById('cmp-body').innerHTML = t('cmp').map((r) => typeof r === 'string'
+      ? '<tr><td class="grp" colspan="4">' + r + '</td></tr>'
+      : '<tr><td>' + r[0] + '</td>' + r.slice(1).map((v) => '<td class="m">' + (v ? yes : no) + '</td>').join('') + '</tr>').join('');
+  }
 
   function renderPrices() {
     const p = PRICES[cur];
     const all = p.chat + p.talkWithChat + p.meet;
     document.querySelectorAll('[data-p]').forEach((el) => {
       const k = el.dataset.p;
-      el.textContent = fmt(k === 'all' ? all : p[k]) + (el.dataset.suffix || '');
+      el.textContent = fmt(k === 'all' ? all : p[k]) + (el.dataset.suffix ? t(el.dataset.suffix) : '');
     });
     document.querySelectorAll('.cur button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.cur === cur)));
     calc();
@@ -592,19 +877,19 @@
 
   function calc() {
     const p = PRICES[cur];
-    const c = val('chat'), t = val('talk'), m = val('meet');
-    const tWith = Math.min(t, c), tAlone = t - tWith;
+    const c = val('chat'), tk = val('talk'), m = val('meet');
+    const tWith = Math.min(tk, c), tAlone = tk - tWith;
     const lines = [];
     if (c) lines.push(['Chat × ' + c, c * p.chat]);
-    if (tWith) lines.push(['Talk עם Chat × ' + tWith, tWith * p.talkWithChat]);
-    if (tAlone) lines.push(['Talk בלי Chat × ' + tAlone, tAlone * p.talkAlone]);
+    if (tWith) lines.push([t('c-l-talk-with') + ' × ' + tWith, tWith * p.talkWithChat]);
+    if (tAlone) lines.push([t('c-l-talk-alone') + ' × ' + tAlone, tAlone * p.talkAlone]);
     if (m) lines.push(['Meet × ' + m, m * p.meet]);
     const net = lines.reduce((s, l) => s + l[1], 0);
     document.getElementById('c-net').textContent = fmt(net);
-    document.getElementById('c-gross').textContent = fmt(net * (1 + VAT)) + ' כולל מע״מ 18%';
+    document.getElementById('c-gross').textContent = fmt(net * (1 + VAT)) + t('c-gross');
     const ul = document.getElementById('c-lines');
     ul.replaceChildren();
-    if (!lines.length) lines.push(['עוד לא נבחרו עובדים', 0]);
+    if (!lines.length) lines.push([t('c-none'), 0]);
     lines.forEach(([a, b]) => {
       const li = document.createElement('li');
       const s1 = document.createElement('span'); s1.textContent = a;
@@ -613,17 +898,38 @@
     });
     if (net) {
       const li = document.createElement('li'); li.className = 'tot';
-      const s1 = document.createElement('span'); s1.textContent = 'לשנה, לפני מע״מ';
+      const s1 = document.createElement('span'); s1.textContent = t('c-year');
       const s2 = document.createElement('span'); s2.textContent = fmt(net * 12);
       li.append(s1, s2); ul.append(li);
     }
     const w = document.getElementById('c-warn');
-    const msg = m > c + t ? 'Meet מתווסף ל-Chat או ל-Talk של אותו עובד, אז מספר עובדי Meet לא יכול לעבור את מספר העובדים עם Chat או Talk.' : '';
+    const msg = m > c + tk ? t('c-warn') : '';
     w.textContent = msg; w.hidden = !msg;
   }
 
+  function apply(l) {
+    lang = l;
+    if (!curChosen) cur = l === 'he' ? 'ils' : 'usd';
+    document.documentElement.lang = l;
+    document.documentElement.dir = l === 'he' ? 'rtl' : 'ltr';
+    document.title = t('page-title');
+    document.querySelectorAll('[data-t]').forEach((e) => (e.textContent = t(e.dataset.t)));
+    document.querySelectorAll('[data-h]').forEach((e) => (e.innerHTML = t(e.dataset.h)));
+    document.querySelectorAll('[data-a]').forEach((e) => e.setAttribute('aria-label', t(e.dataset.a)));
+    document.querySelectorAll('[data-alt]').forEach((e) => (e.alt = t(e.dataset.alt)));
+    document.querySelectorAll('[data-list]').forEach((ul) => {
+      ul.innerHTML = t(ul.dataset.list).map((x) => '<li><svg class="i"><use href="#i-circle-check"/></svg><span>' + x + '</span></li>').join('');
+    });
+    const home = l === 'en' ? './' : './?lang=' + l;
+    ['home-link', 'back-link', 'f-home'].forEach((id) => (document.getElementById(id).href = home));
+    document.getElementById('home-link').setAttribute('aria-label', 'LS Duet, ' + t('f-home'));
+    document.querySelectorAll('#lang-list a').forEach((a) => a.setAttribute('aria-current', String(a.dataset.lang === l)));
+    renderCompare();
+    renderPrices();
+  }
+
   document.querySelectorAll('.cur button').forEach((b) => b.addEventListener('click', () => {
-    cur = b.dataset.cur;
+    cur = b.dataset.cur; curChosen = true;
     try { localStorage.setItem('lsd-cur', cur); } catch (e) {}
     renderPrices();
   }));
@@ -634,69 +940,70 @@
   }));
   Object.values(inputs).forEach((i) => i.addEventListener('input', () => { i.value = i.value.replace(/\D/g, '').slice(0, 4); calc(); }));
   document.querySelectorAll('.presets button').forEach((b) => b.addEventListener('click', () => {
-    const [c, t, m] = b.dataset.set.split(',');
-    inputs.chat.value = c; inputs.talk.value = t; inputs.meet.value = m;
+    const [c, tk, m] = b.dataset.set.split(',');
+    inputs.chat.value = c; inputs.talk.value = tk; inputs.meet.value = m;
     calc();
   }));
-  // The calculator's selection, for the contact form's first line.
-  window.lsdCalcSummary = () => {
-    const c = val('chat'), t = val('talk'), m = val('meet');
-    const parts = [];
-    if (c) parts.push('Chat × ' + c);
-    if (t) parts.push('Talk × ' + t);
-    if (m) parts.push('Meet × ' + m);
-    if (!parts.length) return 'אשמח להצעת מחיר עבור LS Duet.';
-    return 'אשמח להצעת מחיר עבור: ' + parts.join(', ') + ' (לפי המחשבון: ' + document.getElementById('c-net').textContent + ' לחודש לפני מע״מ).';
-  };
-  renderPrices();
-}
 
-// Contact form: same form and backend as the home page (submitContactForm emails info@).
-{
+  // Page language menu (same as the home page)
+  const langBtn = document.getElementById('lang-btn');
+  const langList = document.getElementById('lang-list');
+  langBtn.onclick = (e) => { e.stopPropagation(); langList.hidden = !langList.hidden; langBtn.setAttribute('aria-expanded', String(!langList.hidden)); };
+  document.addEventListener('click', () => { langList.hidden = true; langBtn.setAttribute('aria-expanded', 'false'); });
+  langList.querySelectorAll('a').forEach((a) => (a.onclick = (e) => {
+    e.preventDefault();
+    apply(a.dataset.lang);
+    const u = new URL(location.href); u.searchParams.set('lang', a.dataset.lang); history.replaceState(null, '', u);
+    langList.hidden = true;
+  }));
+
+  // Contact form: same form and backend as the home page (submitContactForm emails info@).
   const CF_URL = 'https://europe-west3-ls-duet.cloudfunctions.net/submitContactForm';
   const CF_MAIL = 'info@lifesync-connect.com';
   const cf = document.getElementById('cf');
   const form = document.getElementById('cf-form');
   const err = document.getElementById('cf-err');
   const sendBtn = document.getElementById('cf-send');
-  const STARTS = ['', 'אשמח להצעת מחיר עבור LS Duet.'];
-  document.getElementById('cf-x').setAttribute('aria-label', 'סגירה');
-  function open(fromCalc) {
-    document.getElementById('cf-title').textContent = 'דברו איתנו על החבילה לצוות שלכם';
-    document.getElementById('cf-sub').textContent = 'כמה עובדים יש לכם, באילו שפות הם מדברים, ואילו חלקים מעניינים אתכם?';
+  const isStart = (v) => !v || LANGS.some((x) => v === T[x]['cf-start'] || v.startsWith(T[x]['cf-start-calc']));
+  function calcSummary() {
+    const parts = [];
+    if (val('chat')) parts.push('Chat × ' + val('chat'));
+    if (val('talk')) parts.push('Talk × ' + val('talk'));
+    if (val('meet')) parts.push('Meet × ' + val('meet'));
+    if (!parts.length) return t('cf-start');
+    return t('cf-start-calc') + parts.join(', ') + t('cf-calc-note').replace('{net}', document.getElementById('c-net').textContent);
+  }
+  function openContact(fromCalc) {
     document.getElementById('cf-form-wrap').hidden = false;
     document.getElementById('cf-done').hidden = true;
     err.hidden = true;
     const msg = form.elements.message;
-    const cur = msg.value.trim();
-    if (!cur || STARTS.includes(cur) || cur.startsWith('אשמח להצעת מחיר עבור:')) {
-      msg.value = fromCalc && window.lsdCalcSummary ? window.lsdCalcSummary() : STARTS[1];
-    }
+    if (isStart(msg.value.trim())) msg.value = fromCalc ? calcSummary() : t('cf-start');
     cf.showModal();
     form.elements.name.focus();
   }
-  function fail(text, withMail) {
-    err.replaceChildren(text);
-    if (withMail) { const a = document.createElement('a'); a.href = 'mailto:' + CF_MAIL; a.dir = 'ltr'; a.textContent = CF_MAIL; err.append(a); }
+  function fail(key) {
+    err.replaceChildren(t(key));
+    if (key === 'cf-fail') { const a = document.createElement('a'); a.href = 'mailto:' + CF_MAIL; a.dir = 'ltr'; a.textContent = CF_MAIL; err.append(a); }
     err.hidden = false;
   }
   form.onsubmit = async (ev) => {
     ev.preventDefault();
     const f = form.elements;
-    if (!f.name.value.trim() || !f.message.value.trim() || !f.email.value.trim() || !f.email.checkValidity()) { fail('נא למלא שם, כתובת אימייל תקינה והודעה.'); return; }
+    if (!f.name.value.trim() || !f.message.value.trim() || !f.email.value.trim() || !f.email.checkValidity()) { fail('cf-missing'); return; }
     err.hidden = true;
-    sendBtn.disabled = true; sendBtn.querySelector('span').textContent = 'שולחים…';
-    const body = { topic: 'general', lang: 'he' };
+    sendBtn.disabled = true; sendBtn.querySelector('span').textContent = t('cf-sending');
+    const body = { topic: 'general', lang };
     ['name', 'email', 'phone', 'company', 'message', 'website'].forEach((k) => (body[k] = f[k].value));
     let ok = false;
     try {
       const r = await fetch(CF_URL, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
       ok = r.ok;
     } catch (e) { ok = false; }
-    sendBtn.disabled = false; sendBtn.querySelector('span').textContent = 'שליחה';
-    if (!ok) { fail('לא הצלחנו לשלוח את ההודעה. נסו שוב, או כתבו לנו ישירות ל-', true); return; }
+    sendBtn.disabled = false; sendBtn.querySelector('span').textContent = t('cf-send');
+    if (!ok) { fail('cf-fail'); return; }
     const p = document.getElementById('cf-ok-p');
-    p.replaceChildren('נחזור אליכם בהקדם לכתובת ');
+    p.replaceChildren(t('cf-ok-p'));
     const b = document.createElement('b'); b.dir = 'ltr'; b.textContent = f.email.value.trim(); p.append(b, '.');
     form.reset();
     document.getElementById('cf-form-wrap').hidden = true;
@@ -705,8 +1012,10 @@
   document.getElementById('cf-x').onclick = () => cf.close();
   document.getElementById('cf-ok-close').onclick = () => cf.close();
   cf.addEventListener('click', (e) => { if (e.target === cf) cf.close(); });
-  document.querySelectorAll('[data-contact]').forEach((a) => a.addEventListener('click', (e) => { e.preventDefault(); open(a.dataset.contact === 'calc'); }));
-  if (location.hash === '#contact') open(false);
+  document.querySelectorAll('[data-contact]').forEach((a) => a.addEventListener('click', (e) => { e.preventDefault(); openContact(a.dataset.contact === 'calc'); }));
+
+  apply(lang);
+  if (location.hash === '#contact') openContact(false);
 }
 </script>
 </body>

@@ -69,7 +69,6 @@
   .bar-end{display:flex;align-items:center;gap:8px}
   .price-link{display:inline-flex;align-items:center;height:44px;padding:0 14px;border-radius:14px;font-size:15px;font-weight:700;color:var(--ink);text-decoration:none}
   .price-link:hover{background:var(--mist)}
-  .price-link[hidden]{display:none}
   .lang-btn{display:inline-flex;align-items:center;gap:8px;height:44px;padding:0 12px;border-radius:14px;background:var(--mist);font-size:14px;font-weight:700;color:var(--ink)}
   .lang-btn svg.i{width:17px;height:17px}
   .lang-btn small{font-weight:500;color:var(--text-secondary)}
@@ -414,7 +413,7 @@
 <header class="topbar">
   <div class="wrap">
     <a class="brand" id="home-link" href="./" aria-label="LS Duet, home"><div class="logo"><svg><use href="#logo-art"/></svg></div><span>LS Duet</span></a>
-    <div class="bar-end"><a class="price-link" id="price-link" href="pricing.html" hidden>מחירון</a><div class="lang-menu"><button type="button" class="lang-btn" id="lang-btn" aria-haspopup="true" aria-expanded="false"><svg class="i"><use href="#i-globe"/></svg><span data-t="pagelang"></span><svg class="i"><use href="#i-chevron"/></svg></button><div class="lang-list" id="lang-list" hidden><a href="?lang=en" data-lang="en" lang="en">English</a><a href="?lang=he" data-lang="he" lang="he" dir="rtl">עברית</a></div></div></div>
+    <div class="bar-end"><a class="price-link" id="price-link" href="pricing.html" data-t="price-link"></a><div class="lang-menu"><button type="button" class="lang-btn" id="lang-btn" aria-haspopup="true" aria-expanded="false"><svg class="i"><use href="#i-globe"/></svg><span data-t="pagelang"></span><svg class="i"><use href="#i-chevron"/></svg></button><div class="lang-list" id="lang-list" hidden><a href="?lang=en" data-lang="en" lang="en">English</a><a href="?lang=he" data-lang="he" lang="he" dir="rtl">עברית</a></div></div></div>
   </div>
 </header>
 
@@ -693,7 +692,7 @@
 <footer>
   <div class="wrap">
     <div class="f-brand"><div class="logo"><svg><use href="#logo-art"/></svg></div><div><b>LS Duet</b><small data-t="f-tag"></small></div></div>
-    <nav><a href="pricing.html" id="price-link-f" hidden>מחירון</a><a href="privacy-policy.html" data-t="f-priv"></a><a href="delete-account.html" data-t="f-del"></a><a href="mailto:info@lifesync-connect.com" dir="ltr">info@lifesync-connect.com</a></nav>
+    <nav><a href="pricing.html" id="price-link-f" data-t="price-link"></a><a href="privacy-policy.html" data-t="f-priv"></a><a href="delete-account.html" data-t="f-del"></a><a href="mailto:info@lifesync-connect.com" dir="ltr">info@lifesync-connect.com</a></nav>
     <div class="by">by BEST-IT © 2026</div>
   </div>
 </footer>
@@ -818,6 +817,7 @@ const T = {
 "cta-desc": "Tell us who you need to talk with, and we’ll put together the language package for your team.",
 "f-tag": "One language package for all your communication",
 "f-priv": "Privacy Policy",
+"price-link": "Pricing",
 "f-del": "Delete Account",
 "v-soon": "Demo video in production",
 "v-cap-msg": "Set your language once, give each contact their own, see their local time, and schedule messages that go out in their language.",
@@ -968,6 +968,7 @@ const T = {
 "cta-desc": "ספרו לנו עם מי אתם צריכים לדבר, ונרכיב את חבילת השפה לצוות שלכם.",
 "f-tag": "חבילת שפה אחת לכל התקשורת שלכם",
 "f-priv": "מדיניות פרטיות",
+"price-link": "מחירון",
 "f-del": "מחיקת חשבון",
 "v-soon": "סרטון ההדגמה בהכנה",
 "v-cap-msg": "מגדירים את השפה שלכם פעם אחת, לכל איש קשר שפה משלו, רואים מה השעה אצלו, ומתזמנים הודעות שיוצאות בשפה שלו.",
@@ -1191,8 +1192,7 @@ function apply(l) {
   document.title = t['page-title'];
   document.querySelectorAll('[data-t]').forEach((e) => { if (t[e.dataset.t] !== undefined) e.textContent = t[e.dataset.t]; });
   document.querySelectorAll('[data-h]').forEach((e) => { if (t[e.dataset.h] !== undefined) e.innerHTML = t[e.dataset.h]; });
-  // The price list is Hebrew only for now.
-  ['price-link', 'price-link-f'].forEach((id) => (document.getElementById(id).hidden = l !== 'he'));
+  ['price-link', 'price-link-f'].forEach((id) => (document.getElementById(id).href = l === 'en' ? 'pricing.html' : 'pricing.html?lang=' + l));
   document.querySelectorAll('#lang-list a').forEach((a) => a.setAttribute('aria-current', String(a.dataset.lang === l)));
   document.getElementById('home-link').href = l === 'en' ? './' : './?lang=' + l;
   setLinks();
