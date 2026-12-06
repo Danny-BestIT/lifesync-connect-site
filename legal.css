@@ -1,0 +1,56 @@
+/* Legal pages (privacy-policy, terms-of-service, delete-account).
+   Brand v2: ink, accent, sand, mist, canvas; Rubik 400/500/700; same top bar feel as the site. */
+:root{
+  color-scheme:light;
+  --canvas:#F5F6F8;--surface:#FFFFFF;--border:#D8DDE4;--divider:#E3E7EC;
+  --text-primary:#1F2A37;--text-body:#2D3642;--text-secondary:#5B6573;
+  --ink:#1F2A37;--accent:#2F5D8A;--sand:#D9C6A5;--sand-tint:#F3EBDD;--mist:#E4E9F0;
+  --font:'Rubik',system-ui,-apple-system,'Segoe UI',sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{font-family:var(--font);font-size:16px;line-height:1.65;background:var(--canvas);color:var(--text-body);-webkit-font-smoothing:antialiased}
+a{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+
+.topbar{position:sticky;top:0;z-index:50;background:rgba(245,246,248,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--divider)}
+.topbar .in{max-width:880px;margin:0 auto;padding:0 20px;display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;font-size:18px;font-weight:700;color:var(--text-primary);text-decoration:none}
+.logo{background:var(--ink);display:flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:12px;flex-shrink:0}
+.logo svg{width:62%;height:62%}
+.legal-nav{display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end}
+.legal-nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;border-radius:12px;font-size:14px;font-weight:500;color:var(--text-secondary);text-decoration:none}
+.legal-nav a:hover{background:var(--mist);color:var(--ink)}
+.legal-nav a[aria-current="page"]{background:var(--mist);color:var(--ink);font-weight:700}
+@media (max-width:640px){.brand span{display:none}.legal-nav a{padding:0 8px;font-size:13px}}
+
+main{max-width:880px;margin:0 auto;padding:32px 20px 48px}
+.doc{background:var(--surface);border:1px solid var(--divider);border-radius:24px;padding:44px 48px}
+@media (max-width:640px){main{padding:16px 12px 32px}.doc{padding:28px 20px;border-radius:18px}}
+h1{font-size:clamp(28px,4vw,38px);line-height:1.15;font-weight:700;color:var(--text-primary);letter-spacing:-.5px}
+.meta{margin-top:10px;font-size:14px;color:var(--text-secondary)}
+h2{font-size:21px;line-height:1.3;font-weight:700;color:var(--text-primary);margin:40px 0 10px}
+h3{font-size:17px;font-weight:700;color:var(--text-primary);margin:24px 0 6px}
+p{margin:10px 0}
+ul,ol{margin:10px 0;padding-inline-start:22px}
+li{margin:6px 0}
+strong{color:var(--text-primary);font-weight:700}
+.lead{font-size:18px;color:var(--text-primary);margin-top:24px}
+.note{background:var(--sand-tint);border-inline-start:4px solid var(--sand);border-radius:12px;padding:14px 18px;margin:18px 0}
+.summary{background:var(--mist);border-radius:16px;padding:18px 22px;margin:22px 0}
+.summary ul{margin:8px 0 0}
+.toc{columns:2;column-gap:32px;margin:18px 0 0;padding-inline-start:22px;font-size:15px}
+@media (max-width:640px){.toc{columns:1}}
+.toc li{margin:4px 0;break-inside:avoid}
+.table-scroll{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:14px;min-width:560px}
+th,td{border:1px solid var(--divider);padding:10px 12px;text-align:start;vertical-align:top}
+th{background:var(--canvas);font-weight:700;color:var(--text-primary)}
+.steps{counter-reset:s;list-style:none;padding:0}
+.steps li{counter-increment:s;position:relative;padding-inline-start:44px;margin:14px 0;min-height:32px}
+.steps li::before{content:counter(s);position:absolute;inset-inline-start:0;top:0;width:32px;height:32px;border-radius:10px;background:var(--ink);color:var(--mist);font-weight:700;display:flex;align-items:center;justify-content:center;font-size:15px}
+.cta{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 20px;border-radius:14px;background:var(--ink);color:var(--mist);font-weight:700;text-decoration:none;margin:6px 0}
+.cta:hover{background:#2E3A48}
+
+footer{max-width:880px;margin:0 auto;padding:0 20px 44px;font-size:13px;color:var(--text-secondary);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+footer a{color:var(--text-secondary)}
