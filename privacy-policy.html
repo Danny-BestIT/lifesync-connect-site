@@ -160,9 +160,9 @@
   <ul>
     <li><strong>Message translation:</strong> the text of the message being translated, the languages, the relevant glossary entries and the grammatical gender setting are sent to <strong>Anthropic</strong> (Claude models). If that fails, the text is sent to <strong>Google Translate</strong>. Earlier messages are not sent as context.</li>
     <li><strong>Meeting summaries and questions about a meeting:</strong> the transcript, participant names and topic are sent to <strong>Anthropic</strong>.</li>
-    <li><strong>Speech recognition, live translation and translated voice:</strong> audio and the resulting text are processed by <strong>Soniox</strong>. If translated speech from Soniox is not available, your device's built-in voice may read the text aloud.</li>
+    <li><strong>Speech recognition, live translation and translated voice:</strong> audio and the resulting text are processed by <strong>Soniox</strong>. If translated speech from Soniox is not available, your device's built-in voice may read the text aloud. Soniox does not store the audio or the text of these live sessions, and keeps only usage records (such as duration and cost) linked to your LS Duet account ID.</li>
   </ul>
-  <p>These providers process the data only to return the result to us, under their commercial API terms, which do not allow them to train their models on it. To stop sending a conversation's text for translation, turn translation off for that contact or group.</p>
+  <p>These providers process the data only to return the result to us, under their commercial API terms, which say they do not use it to train or improve their models. To stop sending a conversation's text for translation, turn translation off for that contact or group.</p>
   <p>Machine translation can be wrong. See the <a href="terms-of-service.html">Terms of Service</a>.</p>
 
   <h2 id="store">5. Where your information is stored</h2>
@@ -182,7 +182,7 @@
         <tr><td><strong>Google Firebase / Google Cloud</strong></td><td>Sign-in, database, server functions, hosting</td><td>Everything stored on our servers (section 5)</td></tr>
         <tr><td><strong>Anthropic</strong></td><td>Translation, meeting summaries</td><td>Text to translate, glossary, meeting transcripts and names</td></tr>
         <tr><td><strong>Google Translate</strong></td><td>Backup translation</td><td>Text to translate</td></tr>
-        <tr><td><strong>Soniox</strong></td><td>Speech to text, live translation, translated voice</td><td>Microphone or call audio, transcript text</td></tr>
+        <tr><td><strong>Soniox</strong></td><td>Speech to text, live translation, translated voice</td><td>Microphone or call audio, transcript text (not stored by Soniox); usage records linked to your account ID</td></tr>
         <tr><td><strong>WhatsApp gateway</strong> (WAHA, run on our servers)</td><td>Connection to the WhatsApp network</td><td>WhatsApp session, messages, contacts, media</td></tr>
         <tr><td><strong>WhatsApp / Meta</strong></td><td>The messaging network itself</td><td>Governed by WhatsApp's own terms and privacy policy</td></tr>
         <tr><td><strong>Expo, Apple and Google push services</strong></td><td>Push notifications</td><td>Push token, sender name, start of the message text</td></tr>
