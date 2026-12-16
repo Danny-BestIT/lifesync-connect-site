@@ -1,94 +1,96 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Delete your LS Duet account</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700&display=swap" rel="stylesheet" />
-  <style>
-    :root {
-      --life-blue: #4A9FD9;
-      --gray-dark: #808291;
-      --gray-light: #D4D6DF;
-      --text: #1f2937;
-      --bg: #ffffff;
-      --panel: #f7f9fb;
-    }
-    * { box-sizing: border-box; }
-    body {
-      font-family: 'Heebo', system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
-      color: var(--text);
-      background: var(--bg);
-      margin: 0;
-      line-height: 1.6;
-    }
-    .wrap { max-width: 760px; margin: 0 auto; padding: 48px 24px 80px; }
-    header { border-bottom: 3px solid var(--life-blue); padding-bottom: 20px; margin-bottom: 32px; }
-    h1 { font-size: 30px; font-weight: 700; margin: 0 0 12px; color: var(--text); }
-    h2 { font-size: 21px; font-weight: 700; margin: 36px 0 12px; color: var(--life-blue); }
-    .meta { color: var(--gray-dark); font-size: 14px; margin: 0; }
-    .meta strong { color: var(--text); font-weight: 500; }
-    p { margin: 12px 0; }
-    ul, ol { margin: 12px 0; padding-inline-start: 24px; }
-    li { margin: 8px 0; }
-    a { color: var(--life-blue); }
-    code { background: var(--panel); padding: 2px 6px; border-radius: 4px; font-size: 0.92em; }
-    .note {
-      background: var(--panel);
-      border-left: 4px solid var(--life-blue);
-      border-radius: 6px;
-      padding: 14px 18px;
-      margin: 20px 0;
-      font-size: 15px;
-    }
-    footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--gray-light); color: var(--gray-dark); font-size: 14px; }
-  </style>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>LS Duet · Delete your account</title>
+<meta name="description" content="How to delete your LS Duet account, what is deleted, and what is kept." />
+<meta name="theme-color" content="#F5F6F8" />
+<link rel="canonical" href="https://lifesync-connect.com/delete-account.html" />
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='33' fill='%231F2A37'/%3E%3Cg transform='translate(19 19) scale(1.192)' fill='none' stroke-linecap='round'%3E%3Cpath d='M8 12a6 6 0 0 1 6-6h16a6 6 0 0 1 6 6v10a6 6 0 0 1-6 6H16l-6 5v-6.2A6 6 0 0 1 8 22z' fill='%232F5D8A'/%3E%3Cpath d='M14 13h14M14 18h10' stroke='%23E4E9F0' stroke-width='2.4'/%3E%3Cpath d='M44 26a6 6 0 0 0-6-6H24a6 6 0 0 0-6 6v8a6 6 0 0 0 6 6h12l6 5v-5.6A6 6 0 0 0 44 34z' fill='%231F2A37' stroke='%23E4E9F0' stroke-width='2.2' stroke-linejoin='round'/%3E%3Cpath d='M24 28h12M24 33h8' stroke='%23D9C6A5' stroke-width='2.4'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="legal.css" />
 </head>
 <body>
-  <div class="wrap">
-    <header>
-      <h1>Delete your LS Duet account</h1>
-      <p class="meta"><strong>App:</strong> LS Duet &nbsp;·&nbsp; <strong>Developer:</strong> Best-IT &nbsp;·&nbsp; <strong>Last updated:</strong> July 8, 2026</p>
-    </header>
-
-    <p>This page explains how to request deletion of your <strong>LS Duet</strong> account and the personal data associated with it, what data is deleted, what (if anything) is retained, and for how long.</p>
-
-    <h2>How to request account deletion</h2>
-    <p>You can request that your LS Duet account and its associated data be deleted in either of these ways:</p>
-    <ol>
-      <li><strong>Email us</strong> — send a request from the email address associated with your LS Duet account to <strong>info@lifesync-connect.com</strong> with the subject line <strong>"Delete my account"</strong>. Sending from your account email lets us verify the request. If you can only write from another address, include the account email in the message.</li>
-      <li><strong>From within the app</strong> — open <strong>Settings</strong> and use the account/logout area to contact us for closure. <em>(A one-tap in-app "Delete account" button is being added; until then, use the email method above, which we action promptly.)</em></li>
-    </ol>
-    <p>We will verify the request and complete the deletion. You will receive a confirmation once it is done.</p>
-
-    <h2>What gets deleted</h2>
-    <p>When your account is deleted, we permanently remove all of the following server-side data:</p>
-    <ul>
-      <li>Your <strong>account / sign-in identity</strong> (Firebase Authentication user — email, display name, and account identifier).</li>
-      <li>Your <strong>WhatsApp session and pairing state</strong>, and your session is unlinked.</li>
-      <li><strong>Message data</strong> associated with your account or session stored on our servers.</li>
-      <li>Your <strong>per-contact translation settings</strong>.</li>
-      <li>Your <strong>scheduled messages</strong>.</li>
-      <li>Your <strong>push-notification tokens</strong> and notification preferences.</li>
-      <li>Your entire <strong>user profile record</strong> on our servers (the <code>users/{account}</code> data tree).</li>
-    </ul>
-    <div class="note">
-      <strong>Data on your device:</strong> Your local content (message history, contacts, tasks, reminders, and knowledge items) is stored only on your device. It is removed when you <strong>uninstall the app</strong> or clear the app's data — deleting your account does not by itself erase the copy held locally on your device.
-    </div>
-
-    <h2>What is retained, and for how long</h2>
-    <ul>
-      <li>For security, audit, and abuse-prevention purposes, we retain a <strong>minimal record that the account was closed</strong> (the account email address and the closure date). This record contains no message content, contacts, or profile data.</li>
-      <li><strong>Transient message documents</strong> that pass through our servers are automatically deleted within a short rolling window (on the order of ~48 hours) as part of normal operation.</li>
-      <li>Deletion requests are actioned <strong>within 30 days</strong> of a verified request; in practice this is usually completed much sooner.</li>
-    </ul>
-
-    <h2>Questions</h2>
-    <p>If you have any questions about account deletion or your data, contact us at <strong>info@lifesync-connect.com</strong>. See also our <a href="https://lifesync-connect.com/privacy-policy">Privacy Policy</a>.</p>
-
-    <footer>© 2026 Best-IT · LS Duet</footer>
+<header class="topbar">
+  <div class="in">
+    <a class="brand" href="./"><span class="logo"><svg viewBox="0 0 52 52" fill="none" stroke-linecap="round" aria-hidden="true"><path d="M8 12a6 6 0 0 1 6-6h16a6 6 0 0 1 6 6v10a6 6 0 0 1-6 6H16l-6 5v-6.2A6 6 0 0 1 8 22z" fill="#2F5D8A"/><path d="M14 13h14M14 18h10" stroke="#E4E9F0" stroke-width="2.4"/><path d="M44 26a6 6 0 0 0-6-6H24a6 6 0 0 0-6 6v8a6 6 0 0 0 6 6h12l6 5v-5.6A6 6 0 0 0 44 34z" fill="#1F2A37" stroke="#E4E9F0" stroke-width="2.2" stroke-linejoin="round"/><path d="M24 28h12M24 33h8" stroke="#D9C6A5" stroke-width="2.4"/></svg></span><span>LS Duet</span></a>
+    <nav class="legal-nav" aria-label="Legal">
+      <a href="privacy-policy.html">Privacy</a>
+      <a href="terms-of-service.html">Terms</a>
+      <a href="delete-account.html" aria-current="page">Delete account</a>
+    </nav>
   </div>
+</header>
+
+<main>
+<article class="doc">
+  <h1>Delete your LS Duet account</h1>
+  <p class="meta">App: LS Duet · Developer: Best-IT · Last updated: December 6, 2026</p>
+
+  <p class="lead">You can ask us to delete your LS Duet account and the personal data linked to it at any time. This page explains how, what is deleted, what we have to keep, and for how long.</p>
+
+  <h2>How to request deletion</h2>
+  <ol class="steps">
+    <li><strong>Email us</strong> at <a href="mailto:info@lifesync-connect.com?subject=Delete%20my%20account">info@lifesync-connect.com</a> with the subject <strong>"Delete my account"</strong>. Send it from the email address you use to sign in to LS Duet, so we can confirm the request is yours. If you write from another address, include your account email and we will check it with you.</li>
+    <li><strong>We confirm and delete.</strong> We act on a confirmed request within <strong>30 days</strong>, usually much sooner, and email you when it is done.</li>
+    <li><strong>Remove the app's data from your devices.</strong> Uninstall the app or clear its data on your phone, and sign out of LS Duet in any browser you used.</li>
+  </ol>
+  <p><a class="cta" href="mailto:info@lifesync-connect.com?subject=Delete%20my%20account">Email a deletion request</a></p>
+  <p>The app does not have a delete button yet, so email is the way to ask for now. Signing out, or uninstalling the app, does <strong>not</strong> delete your account.</p>
+  <div class="note"><strong>If your access comes from your employer:</strong> your organization's administrator can remove your seat, but that does not delete your LS Duet account. To delete it, follow the steps above. We will also remove you from the organization's member list, and we may let the organization know.</div>
+
+  <h2>What we delete</h2>
+  <ul>
+    <li>Your sign-in account: email, name and account ID.</li>
+    <li>Your profile and settings, including translation settings for every contact and group, your glossary and your introduction message.</li>
+    <li>Your WhatsApp connection. We end the session and unlink LS Duet from your WhatsApp.</li>
+    <li>Any message copies still on our servers, and all your scheduled messages.</li>
+    <li>Your meetings: transcripts, translations and summaries.</li>
+    <li>Your linked browsers, push-notification tokens and device details.</li>
+  </ul>
+  <p>When you ask, we will also delete these, which are not covered by the steps above:</p>
+  <ul>
+    <li>translated conversations you held through a shared link;</li>
+    <li>your usage counters (numbers of translations, AI requests and speech minutes);</li>
+    <li>your membership in an organization.</li>
+  </ul>
+
+  <h2>What we keep, and for how long</h2>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>What we keep</th><th>Why</th><th>How long</th></tr></thead>
+      <tbody>
+        <tr><td>A record that the account was closed: email, account ID, closing date, reason, and any coupon used</td><td>Security, preventing abuse, and the same coupon not being used again</td><td>As long as needed for these purposes</td></tr>
+        <tr><td>License history, including a snapshot of the profile at closing</td><td>Audit trail of access and billing</td><td>As long as needed for audit and legal claims</td></tr>
+        <tr><td>Invoices, payment records and the organization's billing details</td><td>Tax and accounting law</td><td>As long as required by law, which is generally 7 years</td></tr>
+        <tr><td>Error logs that mention your account</td><td>Running and fixing the service</td><td>Deleted automatically within 30 days</td></tr>
+        <tr><td>Message copies and delivery receipts still in transit</td><td>Normal operation</td><td>Deleted automatically within 48 hours</td></tr>
+        <tr><td>Server logs and backups</td><td>Security and recovery</td><td>Deleted as they expire in the normal cycle</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>The kept records hold no message content, contacts or meeting transcripts.</p>
+
+  <h2>Data on your phone and in WhatsApp</h2>
+  <ul>
+    <li>Your message history, contacts and other local data are stored <strong>on your phone</strong>. Deleting your account does not erase them. They are removed when you uninstall the app or clear its data.</li>
+    <li>Your WhatsApp account itself is not deleted. Your chats stay in WhatsApp as usual. To check that LS Duet is unlinked, open WhatsApp › Settings › Linked devices.</li>
+  </ul>
+
+  <h2>Deleting only some data</h2>
+  <p>You can keep your account and delete only part of your data. You can delete meetings, scheduled messages and glossary entries in the app, and turn translation off for any contact. For anything else, such as a conversation shared by link, email <a href="mailto:info@lifesync-connect.com">info@lifesync-connect.com</a> and tell us what to delete.</p>
+
+  <h2>Questions</h2>
+  <p>Email <a href="mailto:info@lifesync-connect.com">info@lifesync-connect.com</a>. Our <a href="privacy-policy.html">Privacy Policy</a> explains in full what we collect and why.</p>
+</article>
+</main>
+
+<footer>
+  <span>© 2026 Best-IT · LS Duet</span>
+  <span><a href="privacy-policy.html">Privacy Policy</a> · <a href="terms-of-service.html">Terms of Service</a> · <a href="delete-account.html">Delete account</a></span>
+</footer>
 </body>
 </html>
