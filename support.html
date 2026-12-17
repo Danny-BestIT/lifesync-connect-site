@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>LS Duet · Support</title>
+<meta name="description" content="Get help with the LS Duet app: send us a support request and we will answer by email." />
+<meta name="theme-color" content="#F5F6F8" />
+<link rel="canonical" href="https://lifesync-connect.com/support.html" />
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='33' fill='%231F2A37'/%3E%3Cg transform='translate(19 19) scale(1.192)' fill='none' stroke-linecap='round'%3E%3Cpath d='M8 12a6 6 0 0 1 6-6h16a6 6 0 0 1 6 6v10a6 6 0 0 1-6 6H16l-6 5v-6.2A6 6 0 0 1 8 22z' fill='%232F5D8A'/%3E%3Cpath d='M14 13h14M14 18h10' stroke='%23E4E9F0' stroke-width='2.4'/%3E%3Cpath d='M44 26a6 6 0 0 0-6-6H24a6 6 0 0 0-6 6v8a6 6 0 0 0 6 6h12l6 5v-5.6A6 6 0 0 0 44 34z' fill='%231F2A37' stroke='%23E4E9F0' stroke-width='2.2' stroke-linejoin='round'/%3E%3Cpath d='M24 28h12M24 33h8' stroke='%23D9C6A5' stroke-width='2.4'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="legal.css" />
+<style>
+  /* Support form: same fields and look as the contact form on the home page. */
+  .i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
+  .head{display:flex;align-items:center;gap:14px}
+  .tile{width:48px;height:48px;border-radius:14px;background:var(--ink);color:var(--mist);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+  .tile .i{width:24px;height:24px}
+  .sf{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:22px;position:relative}
+  @media (max-width:640px){.sf{grid-template-columns:1fr}}
+  .sf label{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:500;color:var(--text-body)}
+  .sf label.full{grid-column:1/-1}
+  .sf label small{font-weight:400;color:var(--text-secondary)}
+  .sf input,.sf textarea,.sf select{font:inherit;font-size:16px;color:var(--text-primary);background:var(--canvas);border:1.5px solid var(--border);border-radius:14px;padding:12px 14px;min-height:48px;width:100%}
+  .sf textarea{min-height:150px;resize:vertical}
+  .sf input:focus,.sf textarea:focus,.sf select:focus{outline:none;border-color:var(--accent);background:var(--surface)}
+  .sf .hp{position:absolute;top:0;inset-inline-start:0;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);opacity:0;pointer-events:none}
+  .sf-err{grid-column:1/-1;margin:0;color:#9B2C2C;font-size:14px}
+  .sf-send{grid-column:1/-1;justify-self:start;border:0;cursor:pointer;font-family:inherit;font-size:16px}
+  .sf-send:disabled{opacity:.6;cursor:default}
+  .done{text-align:center;padding:24px 0 8px}
+  .done .i{width:48px;height:48px;color:var(--accent)}
+  .done h2{margin-top:12px}
+  a[dir="ltr"]{white-space:nowrap}
+  .lang-switch{min-height:44px;padding:0 12px;border-radius:12px;border:0;background:none;font:inherit;font-size:14px;font-weight:500;color:var(--text-secondary);cursor:pointer}
+  .lang-switch:hover{background:var(--mist);color:var(--ink)}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-life-buoy" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m4.93 4.93 4.24 4.24"/><path d="m14.83 9.17 4.24-4.24"/><path d="m14.83 14.83 4.24 4.24"/><path d="m9.17 14.83-4.24 4.24"/><circle cx="12" cy="12" r="4"/></symbol>
+  <symbol id="i-send" viewBox="0 0 24 24"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"/><path d="m21.854 2.147-10.94 10.939"/></symbol>
+  <symbol id="i-circle-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></symbol>
+</svg>
+
+<header class="topbar">
+  <div class="in">
+    <a class="brand" href="./"><span class="logo"><svg viewBox="0 0 52 52" fill="none" stroke-linecap="round" aria-hidden="true"><path d="M8 12a6 6 0 0 1 6-6h16a6 6 0 0 1 6 6v10a6 6 0 0 1-6 6H16l-6 5v-6.2A6 6 0 0 1 8 22z" fill="#2F5D8A"/><path d="M14 13h14M14 18h10" stroke="#E4E9F0" stroke-width="2.4"/><path d="M44 26a6 6 0 0 0-6-6H24a6 6 0 0 0-6 6v8a6 6 0 0 0 6 6h12l6 5v-5.6A6 6 0 0 0 44 34z" fill="#1F2A37" stroke="#E4E9F0" stroke-width="2.2" stroke-linejoin="round"/><path d="M24 28h12M24 33h8" stroke="#D9C6A5" stroke-width="2.4"/></svg></span><span>LS Duet</span></a>
+    <nav class="legal-nav" aria-label="Site">
+      <a href="support.html" aria-current="page" data-t="nav-support"></a>
+      <a href="privacy-policy.html" data-t="nav-priv"></a>
+      <a href="terms-of-service.html" data-t="nav-terms"></a>
+      <button type="button" class="lang-switch" id="lang-switch"></button>
+    </nav>
+  </div>
+</header>
+
+<main>
+<article class="doc">
+  <div class="head">
+    <div class="tile"><svg class="i"><use href="#i-life-buoy"/></svg></div>
+    <h1 data-t="h1"></h1>
+  </div>
+  <p class="lead" data-t="lead"></p>
+
+  <div id="sf-wrap">
+    <h2 data-t="form-h"></h2>
+    <p data-t="form-p"></p>
+    <form class="sf" id="sf" novalidate>
+      <label><span data-t="f-name"></span><input name="name" required maxlength="100" autocomplete="name"></label>
+      <label><span data-t="f-email"></span><input name="email" type="email" required maxlength="200" autocomplete="email" dir="ltr"></label>
+      <label><span><span data-t="f-device"></span> <small data-t="f-opt"></small></span>
+        <select name="device">
+          <option value="" data-t="d-none"></option>
+          <option value="iPhone / iPad">iPhone / iPad</option>
+          <option value="Android">Android</option>
+          <option value="Web" data-t="d-web"></option>
+        </select>
+      </label>
+      <label><span><span data-t="f-phone"></span> <small data-t="f-opt"></small></span><input name="phone" type="tel" maxlength="40" autocomplete="tel" dir="ltr"></label>
+      <label class="full"><span data-t="f-msg"></span><textarea name="message" required maxlength="3900" dir="auto"></textarea></label>
+      <div class="hp" aria-hidden="true"><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div>
+      <p class="sf-err" id="sf-err" role="alert" hidden></p>
+      <button type="submit" class="cta sf-send" id="sf-send"><svg class="i"><use href="#i-send"/></svg><span data-t="send"></span></button>
+    </form>
+  </div>
+
+  <div class="done" id="sf-done" hidden>
+    <svg class="i"><use href="#i-circle-check"/></svg>
+    <h2 data-t="ok-h"></h2>
+    <p id="ok-p"></p>
+  </div>
+
+  <h2 data-t="faq-h"></h2>
+  <h3 data-t="q1"></h3>
+  <p data-t="a1"></p>
+  <h3 data-t="q2"></h3>
+  <p data-t="a2"></p>
+  <h3 data-t="q3"></h3>
+  <p><span data-t="a3"></span> <a href="delete-account.html" data-t="a3-link"></a>.</p>
+
+  <h2 data-t="mail-h"></h2>
+  <p><span data-t="mail-p"></span> <a href="mailto:info@lifesync-connect.com?subject=LS%20Duet%20support" dir="ltr">info@lifesync-connect.com</a></p>
+</article>
+</main>
+
+<footer>
+  <span>© 2026 Best-IT · LS Duet</span>
+  <span><a href="support.html" data-t="nav-support"></a> · <a href="privacy-policy.html" data-t="nav-priv"></a> · <a href="terms-of-service.html" data-t="nav-terms"></a> · <a href="delete-account.html" data-t="nav-del"></a></span>
+</footer>
+
+<script>
+const T = {
+  en: {
+    title: 'LS Duet · Support',
+    switchTo: 'עברית',
+    'nav-support': 'Support', 'nav-priv': 'Privacy', 'nav-terms': 'Terms', 'nav-del': 'Delete account',
+    h1: 'LS Duet Support',
+    lead: 'Something not working, or a question about the app? Write to us and we will answer by email.',
+    'form-h': 'Send a support request',
+    'form-p': 'Tell us what happened and what you expected. Describing what is on the screen, or the steps you took, helps us find the problem faster.',
+    'f-name': 'Full name', 'f-email': 'Email (the one you sign in with, if you can)', 'f-device': 'Device', 'f-phone': 'Phone', 'f-opt': '(optional)', 'f-msg': 'How can we help?',
+    'd-none': 'Choose…', 'd-web': 'Web browser',
+    send: 'Send', sending: 'Sending…',
+    missing: 'Please fill in your name, a valid email and a message.',
+    fail: 'We couldn’t send your request. Please try again, or email us at ',
+    'ok-h': 'Thanks, your request was sent',
+    'ok-p': 'We’ll answer you by email at ',
+    'faq-h': 'Common questions',
+    q1: 'How do I connect my WhatsApp?',
+    a1: 'Open LS Duet and follow the connect screen. In WhatsApp, open Settings › Linked devices › Link a device, and scan the code the app shows. You can unlink LS Duet there at any time.',
+    q2: 'A contact’s messages are not translated.',
+    a2: 'Translation is set for each contact. Open the conversation, check that translation is turned on for that contact, and check the language it translates to. If it still does not work, send us a request above.',
+    q3: 'How do I delete my account?',
+    a3: 'In the app, open Settings › Delete account. The full details are on the',
+    'a3-link': 'Delete account page',
+    'mail-h': 'Prefer email?',
+    'mail-p': 'Write to us at'
+  },
+  he: {
+    title: 'LS Duet · תמיכה',
+    switchTo: 'English',
+    'nav-support': 'תמיכה', 'nav-priv': 'פרטיות', 'nav-terms': 'תנאי שימוש', 'nav-del': 'מחיקת חשבון',
+    h1: 'תמיכה ב-LS Duet',
+    lead: 'משהו לא עובד, או שיש לכם שאלה על האפליקציה? כתבו לנו ונחזור אליכם במייל.',
+    'form-h': 'שליחת פנייה לתמיכה',
+    'form-p': 'ספרו לנו מה קרה ומה ציפיתם שיקרה. תיאור של המסך או של הצעדים שעשיתם עוזר לנו למצוא את הבעיה מהר יותר.',
+    'f-name': 'שם מלא', 'f-email': 'אימייל (רצוי זה שאיתו אתם מתחברים)', 'f-device': 'מכשיר', 'f-phone': 'טלפון', 'f-opt': '(לא חובה)', 'f-msg': 'במה נוכל לעזור?',
+    'd-none': 'בחירה…', 'd-web': 'דפדפן',
+    send: 'שליחה', sending: 'שולחים…',
+    missing: 'נא למלא שם, כתובת אימייל תקינה והודעה.',
+    fail: 'לא הצלחנו לשלוח את הפנייה. נסו שוב, או כתבו לנו ישירות ל-',
+    'ok-h': 'תודה, הפנייה נשלחה',
+    'ok-p': 'נחזור אליכם במייל לכתובת ',
+    'faq-h': 'שאלות נפוצות',
+    q1: 'איך מחברים את הוואטסאפ?',
+    a1: 'פתחו את LS Duet ועקבו אחרי מסך החיבור. בוואטסאפ פתחו הגדרות › מכשירים מקושרים › קישור מכשיר, וסרקו את הקוד שהאפליקציה מציגה. אפשר לנתק את LS Duet משם בכל רגע.',
+    q2: 'ההודעות של איש קשר לא מתורגמות.',
+    a2: 'התרגום מוגדר לכל איש קשר בנפרד. פתחו את השיחה, ודאו שהתרגום מופעל לאיש הקשר הזה ובדקו לאיזו שפה הוא מתרגם. אם זה עדיין לא עובד, שלחו לנו פנייה כאן למעלה.',
+    q3: 'איך מוחקים את החשבון?',
+    a3: 'באפליקציה פתחו הגדרות › מחיקת חשבון. כל הפרטים נמצאים ב',
+    'a3-link': 'דף מחיקת החשבון',
+    'mail-h': 'מעדיפים מייל?',
+    'mail-p': 'כתבו לנו לכתובת'
+  }
+};
+const MAIL = 'info@lifesync-connect.com';
+const URL_ = 'https://europe-west3-ls-duet.cloudfunctions.net/submitContactForm';
+const qs = new URLSearchParams(location.search).get('lang');
+let lang = qs === 'he' || qs === 'en' ? qs : ((navigator.language || '').toLowerCase().startsWith('he') ? 'he' : 'en');
+function apply() {
+  const t = T[lang];
+  document.documentElement.lang = lang;
+  document.documentElement.dir = lang === 'he' ? 'rtl' : 'ltr';
+  document.title = t.title;
+  document.querySelectorAll('[data-t]').forEach((el) => { el.textContent = t[el.dataset.t]; });
+  const sw = document.getElementById('lang-switch');
+  sw.textContent = t.switchTo;
+  sw.lang = lang === 'he' ? 'en' : 'he';
+}
+document.getElementById('lang-switch').onclick = () => {
+  lang = lang === 'he' ? 'en' : 'he';
+  history.replaceState(null, '', '?lang=' + lang);
+  apply();
+};
+apply();
+
+const form = document.getElementById('sf');
+function showError(key) {
+  const e = document.getElementById('sf-err');
+  e.replaceChildren(T[lang][key]);
+  if (key === 'fail') { const a = document.createElement('a'); a.href = 'mailto:' + MAIL; a.dir = 'ltr'; a.textContent = MAIL; e.append(a); }
+  e.hidden = false;
+}
+form.onsubmit = async (ev) => {
+  ev.preventDefault();
+  const f = form.elements;
+  if (!f.name.value.trim() || !f.message.value.trim() || !f.email.value.trim() || !f.email.checkValidity()) { showError('missing'); return; }
+  document.getElementById('sf-err').hidden = true;
+  const btn = document.getElementById('sf-send');
+  btn.disabled = true; btn.querySelector('span').textContent = T[lang].sending;
+  // The server has no device field: it goes on the first line of the message.
+  const device = f.device.value;
+  const body = {
+    topic: 'support', lang,
+    name: f.name.value, email: f.email.value, phone: f.phone.value, company: '', website: f.website.value,
+    message: (device ? 'Device: ' + device + '\n\n' : '') + f.message.value
+  };
+  let ok = false;
+  try {
+    const r = await fetch(URL_, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+    ok = r.ok;
+  } catch (e) { ok = false; }
+  btn.disabled = false; btn.querySelector('span').textContent = T[lang].send;
+  if (!ok) { showError('fail'); return; }
+  const p = document.getElementById('ok-p');
+  p.replaceChildren(T[lang]['ok-p']);
+  const b = document.createElement('b'); b.dir = 'ltr'; b.textContent = f.email.value.trim(); p.append(b, '.');
+  form.reset();
+  document.getElementById('sf-wrap').hidden = true;
+  document.getElementById('sf-done').hidden = false;
+};
+</script>
+</body>
+</html>
