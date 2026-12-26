@@ -28,7 +28,7 @@
 <main>
 <article class="doc">
   <h1>Privacy Policy</h1>
-  <p class="meta">LS Duet · Best-IT · Last updated: December 16, 2026</p>
+  <p class="meta">LS Duet · Best-IT · Last updated: December 26, 2026</p>
 
   <p class="lead">This policy explains what information <strong>LS Duet</strong> ("LS Duet", "we", "us") collects when you use the LS Duet mobile app, the LS Duet web app and our website, what we do with it, who helps us process it, how long we keep it, and how you can have it deleted.</p>
   <p>LS Duet is operated by Best-IT. Using LS Duet is also subject to our <a href="terms-of-service.html">Terms of Service</a>.</p>
@@ -171,6 +171,7 @@
     <li><strong>On your phone:</strong> your full message history, contacts, and the app's local data. Deleting the app or clearing its data removes them.</li>
     <li><strong>On our servers:</strong> Google Firebase / Google Cloud in the European Union (Frankfurt, europe-west3). This holds account and profile data, settings, scheduled messages, temporary message copies, meeting transcripts, conversations by link, organization and billing records, and technical logs.</li>
     <li><strong>On our WhatsApp gateway servers:</strong> your WhatsApp session, and media files received through it.</li>
+    <li><strong>In transit through Cloudflare:</strong> requests from our servers to our WhatsApp gateway, and the replies to them, pass through Cloudflare's global network. We have turned off caching for this traffic.</li>
     <li><strong>In your browser:</strong> when you use the web app, the data shown on screen and a few app settings.</li>
   </ul>
 
@@ -185,6 +186,7 @@
         <tr><td><strong>Google Translate</strong></td><td>Backup translation</td><td>Text to translate</td></tr>
         <tr><td><strong>Soniox</strong></td><td>Speech to text, live translation, translated voice</td><td>Microphone or call audio, transcript text (not stored by Soniox); usage records linked to your account ID</td></tr>
         <tr><td><strong>WhatsApp gateway</strong> (WAHA, run on our servers)</td><td>Connection to the WhatsApp network</td><td>WhatsApp session, messages, contacts, media</td></tr>
+        <tr><td><strong>Cloudflare</strong></td><td>Secure connection between our servers and our WhatsApp gateway</td><td>Messages, phone numbers, contact and group names, and WhatsApp connection data, while in transit; technical logs</td></tr>
         <tr><td><strong>WhatsApp / Meta</strong></td><td>The messaging network itself</td><td>Governed by WhatsApp's own terms and privacy policy</td></tr>
         <tr><td><strong>Expo, Apple and Google push services</strong></td><td>Push notifications</td><td>Push token, sender name, start of the message text</td></tr>
         <tr><td><strong>Resend</strong></td><td>Email</td><td>Email address and email content: invitations, verification, reports, support</td></tr>
@@ -236,13 +238,13 @@
   <p>Depending on where you live, for example in Israel under the Privacy Protection Law, or in the EU, EEA or UK under the GDPR, you may have further rights. These include objecting to or restricting processing, data portability, and complaining to a data protection authority. To use any of these rights, email <a href="mailto:info@lifesync-connect.com">info@lifesync-connect.com</a>. We will reply within 30 days.</p>
 
   <h2 id="security">10. Security</h2>
-  <p>All network traffic is encrypted in transit with HTTPS/TLS, and the phone-to-browser connection is encrypted end to end. Access to our servers and data requires authentication, sensitive records can be accessed by our servers only, and staff access is limited. No system is completely secure, but we work to protect your information and will notify you and the authorities of a breach where the law requires.</p>
+  <p>All network traffic is encrypted in transit with HTTPS/TLS, and the phone-to-browser connection is encrypted end to end. Requests from our servers to our WhatsApp gateway are encrypted on their way to and from Cloudflare, which processes them on our behalf in order to route them. This part of the connection is not end-to-end encrypted. Access to our servers and data requires authentication, sensitive records can be accessed by our servers only, and staff access is limited. No system is completely secure, but we work to protect your information and will notify you and the authorities of a breach where the law requires.</p>
 
   <h2 id="children">11. Age requirement</h2>
   <p>LS Duet is meant for adults <strong>aged 18 and over</strong>, mainly for business use. We do not knowingly collect information from children. If you believe a child has given us information, contact us and we will delete it.</p>
 
   <h2 id="transfers">12. International transfers</h2>
-  <p>Our main database is in the European Union. Some providers, including Anthropic, Soniox, Google, Expo and Resend, may process data in other countries, including the United States. Where the law requires, these transfers are protected by appropriate safeguards such as the European Commission's Standard Contractual Clauses. Israel is recognized by the European Commission as providing adequate protection for personal data.</p>
+  <p>Our main database is in the European Union. Some providers, including Anthropic, Soniox, Google, Cloudflare, Expo and Resend, may process data in other countries, including the United States. Where the law requires, these transfers are protected by appropriate safeguards such as the European Commission's Standard Contractual Clauses. Israel is recognized by the European Commission as providing adequate protection for personal data.</p>
 
   <h2 id="changes">13. Changes to this policy</h2>
   <p>We may update this policy as LS Duet changes. We will change the date at the top. If a change is significant, we will also tell you in the app or by email before it takes effect.</p>
